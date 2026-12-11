@@ -1,0 +1,41 @@
+timestamp,user,role,action,detail
+2026-12-08T11:13:53,Demo officer,Inspection officer,view_page,Overview
+2026-12-08T11:14:26,Demo officer,Inspection officer,view_page,Inspection list
+2026-12-08T11:16:02,Demo officer,Inspection officer,view_page,School profile
+2026-12-08T11:16:16,Demo officer,Inspection officer,view_page,Duplicate learners
+2026-12-08T11:16:20,Demo officer,Inspection officer,view_page,Model & feedback loop
+2026-12-08T11:21:40,Demo officer,Inspection officer,view_page,Overview
+2026-12-08T11:21:48,Demo officer,Inspection officer,view_page,Inspection list
+2026-12-08T11:21:51,Demo officer,Inspection officer,view_page,School profile
+2026-12-08T11:22:00,Demo officer,Inspection officer,view_page,Duplicate learners
+2026-12-08T11:22:06,Demo officer,Inspection officer,view_page,Model & feedback loop
+2026-12-08T11:22:07,Demo officer,Inspection officer,view_page,Audit log
+2026-12-08T11:22:27,Demo officer,Administrator,view_page,Overview
+2026-12-08T11:23:42,Demo officer,Administrator,view_page,Inspection list
+2026-12-08T11:24:15,Demo officer,Administrator,view_page,School profile
+2026-12-08T11:25:25,Demo officer,Administrator,view_page,Duplicate learners
+2026-12-08T11:25:51,Demo officer,Administrator,view_page,Model & feedback loop
+2026-12-08T11:26:27,Demo officer,Administrator,view_page,Audit log
+2026-12-08T17:04:27,Demo officer,Inspection officer,view_page,Overview
+2026-12-10T19:15:24,Demo officer,Inspection officer,view_page,Overview
+2026-12-10T19:15:25,Demo officer,Inspection officer,view_page,Overview
+2026-12-11T08:25:53,Demo officer,Inspection officer,view_page,Overview
+2026-12-11T08:26:40,Demo officer,Inspection officer,view_page,Inspection list
+2026-12-11T08:27:07,Demo officer,Inspection officer,view_page,School profile
+2026-12-11T08:27:26,Demo officer,Inspection officer,view_page,Duplicate learners
+2026-12-11T08:27:34,Demo officer,Inspection officer,view_page,Model & feedback loop
+2026-12-11T08:27:41,Demo officer,Inspection officer,view_page,Audit log
+2026-12-11T10:16:54,Demo officer,Inspection officer,view_page,Overview
+2026-12-11T10:16:57,Demo officer,Inspection officer,view_page,School profile
+2026-12-11T10:18:08,Demo officer,Inspection officer,view_page,Duplicate learners
+2026-12-11T10:20:41,Demo officer,Inspection officer,view_page,Model & feedback loop
+2026-12-11T10:21:49,Demo officer,Inspection officer,view_page,Audit log
+2026-12-11T10:22:16,David Garang,Administrator,view_page,Model & feedback loop
+2026-12-11T10:22:16,David Garang,Administrator,view_page,Audit log
+2026-12-11T10:23:21,David Garang,Administrator,view_page,Overview
+2026-12-11T13:11:37,Demo officer,Inspection officer,view_page,Overview
+2026-12-11T13:13:20,David Garang,Administrator,view_page,Inspection list
+2026-12-11T13:13:49,David Garang,Administrator,view_page,School profile
+2026-12-11T13:14:13,David Garang,Administrator,view_page,Duplicate learners
+2026-12-11T13:14:29,David Garang,Administrator,view_page,Model & feedback loop
+2026-12-11T13:14:49,David Garang,Administrator,view_page,Audit log

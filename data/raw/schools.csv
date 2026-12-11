@@ -1,0 +1,1001 @@
+school_id,school_name,district,region,level,location,ownership,refugee_hosting_district
+S00001,Model Kyotera Secondary School,Kagadi,Western,Secondary,Rural,Government,True
+P00002,Light Kisinga Primary School,Kampala,Central,Primary,Urban,Government-aided,False
+P00003,Integrated Kyotera Primary School,Iganga,Eastern,Primary,Rural,Government,False
+P00004,Light Pece Primary School,Lira,Northern,Primary,Rural,Government-aided,False
+P00005,St. Kizito Kyangwali Primary School,Moroto,Northern,Primary,Rural,Government,False
+P00006,Integrated Bukoto Primary School,Jinja,Eastern,Primary,Urban,Government,False
+P00007,Church of Uganda Koro Primary School,Moroto,Northern,Primary,Rural,Government,False
+P00008,Seventh-day Adventist Oli Primary School,Mukono,Central,Primary,Rural,Government,False
+P00009,St. Joseph's Katikekile Primary School,Mbarara,Western,Primary,Rural,Government,False
+P00010,Bishop Layibi Primary School,Kampala,Central,Primary,Urban,Government-aided,False
+P00011,Light Bumbobi Primary School,Jinja,Eastern,Primary,Urban,Government,False
+S00012,St. Kizito Layibi Secondary School,Gulu,Northern,Secondary,Rural,Government-aided,False
+P00013,Model Rubaya Primary School,Luwero,Central,Primary,Urban,Government,False
+P00014,St. Charles Lwanga Kyanamira Primary School,Luwero,Central,Primary,Urban,Government,False
+P00015,Church of Uganda Gweri Primary School,Mbale,Eastern,Primary,Rural,Government,False
+S00016,St. Charles Lwanga Kyanamira Secondary School,Mukono,Central,Secondary,Rural,Government,False
+S00017,Integrated Koro Secondary School,Kagadi,Western,Secondary,Rural,Government,True
+S00018,Community Nyendo Secondary School,Mukono,Central,Secondary,Rural,Government,False
+P00019,St. Mary's Kitswamba Primary School,Arua,Northern,Primary,Rural,Government,True
+P00020,St. Joseph's Nakivale Primary School,Soroti,Eastern,Primary,Rural,Government,False
+P00021,Uganda Martyrs Mulanda Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00022,Kings Mpigi Primary School,Mukono,Central,Primary,Urban,Government,False
+P00023,St. Peter's Kasawo Primary School,Mbale,Eastern,Primary,Urban,Government,False
+P00024,Community Pajulu Primary School,Isingiro,Western,Primary,Rural,Government-aided,True
+P00025,Hope Mulanda Primary School,Arua,Northern,Primary,Rural,Government,True
+P00026,St. Mary's Lwemiyaga Primary School,Soroti,Eastern,Primary,Rural,Government,False
+P00027,St. Peter's Nakaloke Primary School,Gulu,Northern,Primary,Rural,Government,False
+S00028,Seventh-day Adventist Buwama Secondary School,Kotido,Northern,Secondary,Rural,Government,False
+P00029,Kings Muhorro Primary School,Kampala,Central,Primary,Urban,Government-aided,False
+S00030,Seventh-day Adventist Pakele Secondary School,Iganga,Eastern,Secondary,Rural,Government,False
+P00031,Kings Pece Primary School,Hoima,Western,Primary,Urban,Government-aided,False
+P00032,Bishop Lwemiyaga Primary School,Kasese,Western,Primary,Rural,Government,False
+S00033,St. Kizito Adekokwok Secondary School,Iganga,Eastern,Secondary,Rural,Government,False
+P00034,Hope Budondo Primary School,Mbarara,Western,Primary,Rural,Government,False
+P00035,Mother Kevin Nakapelimoru Primary School,Kabale,Western,Primary,Urban,Government-aided,False
+P00036,Kings Ntenjeru Primary School,Luwero,Central,Primary,Rural,Government,False
+P00037,Kings Busunju Primary School,Mukono,Central,Primary,Urban,Government,False
+P00038,Model Rengen Primary School,Mukono,Central,Primary,Rural,Government,False
+P00039,Integrated Busunju Primary School,Isingiro,Western,Primary,Rural,Government,True
+P00040,St. Peter's Pajulu Primary School,Hoima,Western,Primary,Rural,Government,False
+P00041,St. Charles Lwanga Nakawa Primary School,Hoima,Western,Primary,Rural,Government,False
+P00042,Model Bardege Primary School,Adjumani,Northern,Primary,Rural,Government-aided,True
+S00043,St. Kizito Oli Secondary School,Arua,Northern,Secondary,Rural,Government,True
+P00044,Bishop Kigorobya Primary School,Kampala,Central,Primary,Urban,Government,False
+P00045,Model Kakoba Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00046,Hope Kitwe Primary School,Mbale,Eastern,Primary,Rural,Government,False
+P00047,Mixed Muhorro Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00048,Uganda Martyrs Muhorro Primary School,Wakiso,Central,Primary,Urban,Government,False
+S00049,St. Peter's Nakaloke Secondary School,Mukono,Central,Secondary,Urban,Government,False
+P00050,Uganda Martyrs Bombo Primary School,Mukono,Central,Primary,Urban,Government,False
+P00051,Integrated Nagongera Primary School,Arua,Northern,Primary,Rural,Government,True
+S00052,St. Charles Lwanga Bombo Secondary School,Kasese,Western,Secondary,Urban,Government,False
+P00053,Kings Namugongo Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00054,St. Joseph's Namugongo Primary School,Gulu,Northern,Primary,Rural,Government-aided,False
+S00055,Bishop Ntenjeru Secondary School,Mukono,Central,Secondary,Rural,Government-aided,False
+P00056,Model Busunju Primary School,Mbarara,Western,Primary,Rural,Government,False
+S00057,Integrated Ober Secondary School,Gulu,Northern,Secondary,Rural,Government,False
+P00058,St. Peter's Bardege Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00059,St. Kizito Adekokwok Primary School,Mbale,Eastern,Primary,Rural,Government,False
+S00060,Mixed Pajulu Secondary School,Iganga,Eastern,Secondary,Rural,Government,False
+S00061,Uganda Martyrs Kyangwali Secondary School,Gulu,Northern,Secondary,Rural,Government,False
+P00062,St. Mary's Nyendo Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00063,Seventh-day Adventist Nansana Primary School,Kabale,Western,Primary,Rural,Government,False
+S00064,Hope Kasawo Secondary School,Wakiso,Central,Secondary,Urban,Government-aided,False
+S00065,Light Kayunga Secondary School,Arua,Northern,Secondary,Rural,Government,True
+P00066,St. Peter's Katikekile Primary School,Arua,Northern,Primary,Rural,Government,True
+P00067,Light Kigorobya Primary School,Lira,Northern,Primary,Rural,Government,False
+S00068,Integrated Kakiri Secondary School,Arua,Northern,Secondary,Urban,Government,True
+P00069,Uganda Martyrs Rugaaga Primary School,Adjumani,Northern,Primary,Rural,Government,True
+S00070,Integrated Gweri Secondary School,Kasese,Western,Secondary,Rural,Government,False
+P00071,Muslim Pece Primary School,Luwero,Central,Primary,Rural,Government,False
+P00072,Mother Kevin Bugambe Primary School,Kotido,Northern,Primary,Rural,Government,False
+S00073,Mixed Kayunga Secondary School,Mbale,Eastern,Secondary,Rural,Government,False
+P00074,St. Charles Lwanga Nakapelimoru Primary School,Kabale,Western,Primary,Urban,Government,False
+P00075,St. Kizito Bumbobi Primary School,Kampala,Central,Primary,Urban,Government,False
+P00076,Model Bugambe Primary School,Soroti,Eastern,Primary,Rural,Government,False
+S00077,Integrated Mabaale Secondary School,Kagadi,Western,Secondary,Rural,Government,True
+P00078,Seventh-day Adventist Bweyogerere Primary School,Kagadi,Western,Primary,Rural,Government-aided,True
+P00079,Mixed Bugambe Primary School,Kampala,Central,Primary,Urban,Government,False
+P00080,St. Mary's Bukoto Primary School,Hoima,Western,Primary,Urban,Government,False
+S00081,Kings Rugashari Secondary School,Arua,Northern,Secondary,Rural,Government,True
+S00082,Mixed Kyanamira Secondary School,Isingiro,Western,Secondary,Rural,Government-aided,True
+P00083,Community Ofua Primary School,Kampala,Central,Primary,Urban,Government,False
+S00084,Integrated Bwera Secondary School,Adjumani,Northern,Secondary,Rural,Government,True
+P00085,Muslim Namugongo Primary School,Jinja,Eastern,Primary,Rural,Government,False
+S00086,St. Kizito Bombo Secondary School,Kampala,Central,Secondary,Urban,Government,False
+S00087,Muslim Bugambe Secondary School,Luwero,Central,Secondary,Rural,Government,False
+P00088,Muslim Bumbobi Primary School,Arua,Northern,Primary,Rural,Government,True
+P00089,St. Peter's Wobulenzi Primary School,Moroto,Northern,Primary,Rural,Government,False
+P00090,Hope Busunju Primary School,Tororo,Eastern,Primary,Urban,Government,False
+P00091,St. Kizito Rwanyamahembe Primary School,Iganga,Eastern,Primary,Rural,Government,False
+P00092,Church of Uganda Nagongera Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00093,St. Joseph's Rengen Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00094,Seventh-day Adventist Nagongera Primary School,Moroto,Northern,Primary,Rural,Government,False
+P00095,Muslim Gweri Primary School,Gulu,Northern,Primary,Rural,Government,False
+S00096,Mixed Ofua Secondary School,Mbarara,Western,Secondary,Rural,Government,False
+P00097,Mother Kevin Ofua Primary School,Isingiro,Western,Primary,Rural,Government,True
+S00098,St. Joseph's Nakaloke Secondary School,Wakiso,Central,Secondary,Urban,Government,False
+P00099,Light Bukoto Primary School,Luwero,Central,Primary,Rural,Government-aided,False
+P00100,Bishop Kakoba Primary School,Kabale,Western,Primary,Urban,Government,False
+S00101,St. Charles Lwanga Bugambe Secondary School,Mbale,Eastern,Secondary,Rural,Government,False
+P00102,Light Rwanyamahembe Primary School,Moroto,Northern,Primary,Rural,Government,False
+P00103,Community Kalagala Primary School,Masaka,Central,Primary,Urban,Government-aided,False
+P00104,Integrated Busaana Primary School,Kagadi,Western,Primary,Rural,Government,True
+P00105,Mixed Kitswamba Primary School,Soroti,Eastern,Primary,Urban,Government,False
+P00106,Light Kisaasi Primary School,Lira,Northern,Primary,Urban,Government,False
+P00107,Model Ofua Primary School,Iganga,Eastern,Primary,Rural,Government,False
+S00108,Church of Uganda Nakivale Secondary School,Jinja,Eastern,Secondary,Rural,Government,False
+P00109,Model Nadunget Primary School,Mbarara,Western,Primary,Rural,Government,False
+P00110,Community Rugashari Primary School,Kabale,Western,Primary,Rural,Government,False
+P00111,Mother Kevin Arapai Primary School,Kasese,Western,Primary,Rural,Government,False
+P00112,Hope Buwama Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00113,Bishop Nakawa Primary School,Luwero,Central,Primary,Urban,Government-aided,False
+P00114,Church of Uganda Bukoto Primary School,Soroti,Eastern,Primary,Rural,Government,False
+P00115,Integrated Nyamitanga Primary School,Moroto,Northern,Primary,Rural,Government,False
+S00116,Kings Kasawo Secondary School,Mbarara,Western,Secondary,Rural,Government,False
+P00117,Integrated Pece Primary School,Kasese,Western,Primary,Rural,Government,False
+S00118,Hope Kisinga Secondary School,Adjumani,Northern,Secondary,Rural,Government,True
+P00119,Hope Pajulu Primary School,Mukono,Central,Primary,Rural,Government-aided,False
+S00120,St. Joseph's Kigorobya Secondary School,Lira,Northern,Secondary,Rural,Government,False
+S00121,St. Charles Lwanga Muhorro Secondary School,Gulu,Northern,Secondary,Rural,Government,False
+P00122,Light Rugaaga Primary School,Mbale,Eastern,Primary,Urban,Government,False
+S00123,St. Kizito Kyangwali Secondary School,Mbarara,Western,Secondary,Rural,Government,False
+P00124,St. Kizito Bukoto Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00125,Community Lwemiyaga Primary School,Moroto,Northern,Primary,Rural,Government,False
+S00126,Integrated Rugashari Secondary School,Jinja,Eastern,Secondary,Urban,Government,False
+P00127,Muslim Kiboga Primary School,Arua,Northern,Primary,Rural,Government,True
+P00128,Muslim Busaana Primary School,Wakiso,Central,Primary,Rural,Government,False
+P00129,Uganda Martyrs Busaana Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00130,Uganda Martyrs Ofua Primary School,Arua,Northern,Primary,Rural,Government,True
+P00131,Muslim Nakawa Primary School,Mbale,Eastern,Primary,Urban,Government,False
+P00132,Mixed Kasawo Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00133,Mother Kevin Budondo Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00134,Uganda Martyrs Nakapelimoru Primary School,Kasese,Western,Primary,Rural,Government,False
+P00135,Uganda Martyrs Kalagala Primary School,Iganga,Eastern,Primary,Rural,Government-aided,False
+P00136,Church of Uganda Bugambe Primary School,Jinja,Eastern,Primary,Rural,Government,False
+S00137,Bishop Kyangwali Secondary School,Lira,Northern,Secondary,Rural,Government-aided,False
+P00138,Kings Nansana Primary School,Isingiro,Western,Primary,Rural,Government,True
+P00139,St. Peter's Kisaasi Primary School,Hoima,Western,Primary,Rural,Government-aided,False
+P00140,Church of Uganda Kireka Primary School,Mukono,Central,Primary,Urban,Government,False
+P00141,Mixed Kakiri Primary School,Gulu,Northern,Primary,Urban,Government,False
+P00142,Hope Bumbobi Primary School,Wakiso,Central,Primary,Urban,Government,False
+P00143,St. Kizito Kitwe Primary School,Tororo,Eastern,Primary,Urban,Government,False
+P00144,St. Kizito Pece Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00145,Church of Uganda Budondo Primary School,Kabale,Western,Primary,Rural,Government,False
+P00146,Bishop Mpigi Primary School,Moroto,Northern,Primary,Rural,Government,False
+P00147,Church of Uganda Namugongo Primary School,Soroti,Eastern,Primary,Urban,Government,False
+P00148,Integrated Kisaasi Primary School,Hoima,Western,Primary,Urban,Government,False
+P00149,Bishop Nakapelimoru Primary School,Adjumani,Northern,Primary,Rural,Government-aided,True
+S00150,St. Charles Lwanga Kalagala Secondary School,Kampala,Central,Secondary,Urban,Government,False
+P00151,Hope Kakoba Primary School,Kabale,Western,Primary,Rural,Government-aided,False
+S00152,Muslim Kigorobya Secondary School,Mbale,Eastern,Secondary,Rural,Government,False
+P00153,Integrated Bweyogerere Primary School,Masaka,Central,Primary,Rural,Government,False
+P00154,Seventh-day Adventist Bwera Primary School,Mbale,Eastern,Primary,Urban,Government,False
+P00155,St. Peter's Nakapelimoru Primary School,Mbarara,Western,Primary,Rural,Government,False
+P00156,Integrated Ofua Primary School,Mukono,Central,Primary,Urban,Government-aided,False
+P00157,Church of Uganda Nakapelimoru Primary School,Kampala,Central,Primary,Rural,Government,False
+S00158,St. Peter's Nyamitanga Secondary School,Kasese,Western,Secondary,Rural,Government,False
+P00159,Mother Kevin Rugaaga Primary School,Kampala,Central,Primary,Urban,Government-aided,False
+P00160,Mixed Kitwe Primary School,Kampala,Central,Primary,Urban,Government,False
+P00161,Model Kabingo Primary School,Adjumani,Northern,Primary,Rural,Government,True
+S00162,St. Peter's Bardege Secondary School,Arua,Northern,Secondary,Rural,Government,True
+S00163,Light Nansana Secondary School,Kampala,Central,Secondary,Urban,Government-aided,False
+P00164,Mother Kevin Kasawo Primary School,Tororo,Eastern,Primary,Urban,Government,False
+S00165,Bishop Nyendo Secondary School,Luwero,Central,Secondary,Rural,Government,False
+S00166,St. Kizito Pakele Secondary School,Kotido,Northern,Secondary,Rural,Government,False
+S00167,St. Kizito Nansana Secondary School,Kotido,Northern,Secondary,Rural,Government-aided,False
+S00168,St. Mary's Nyendo Secondary School,Kasese,Western,Secondary,Urban,Government,False
+S00169,Integrated Rubaya Secondary School,Kampala,Central,Secondary,Urban,Government-aided,False
+P00170,Church of Uganda Rengen Primary School,Mbale,Eastern,Primary,Rural,Government,False
+S00171,St. Joseph's Kyotera Secondary School,Arua,Northern,Secondary,Rural,Government,True
+P00172,Kings Kabingo Primary School,Mbale,Eastern,Primary,Urban,Government,False
+P00173,St. Charles Lwanga Kisinga Primary School,Hoima,Western,Primary,Urban,Government-aided,False
+P00174,St. Charles Lwanga Pakele Primary School,Jinja,Eastern,Primary,Urban,Government,False
+P00175,St. Joseph's Kasawo Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00176,St. Peter's Bumbobi Primary School,Lira,Northern,Primary,Rural,Government,False
+S00177,Seventh-day Adventist Ntenjeru Secondary School,Kasese,Western,Secondary,Rural,Government-aided,False
+P00178,Bishop Nadunget Primary School,Wakiso,Central,Primary,Urban,Government,False
+P00179,Muslim Kalagala Primary School,Kabale,Western,Primary,Rural,Government,False
+S00180,Muslim Bwera Secondary School,Luwero,Central,Secondary,Rural,Government,False
+P00181,St. Mary's Bugambe Primary School,Mbale,Eastern,Primary,Rural,Government,False
+P00182,Model Nansana Primary School,Hoima,Western,Primary,Rural,Government,False
+P00183,St. Joseph's Koro Primary School,Kabale,Western,Primary,Rural,Government,False
+S00184,Model Arapai Secondary School,Kotido,Northern,Secondary,Rural,Government,False
+P00185,St. Mary's Kayunga Primary School,Jinja,Eastern,Primary,Urban,Government-aided,False
+P00186,St. Charles Lwanga Dzaipi Primary School,Mbarara,Western,Primary,Rural,Government,False
+P00187,Uganda Martyrs Kayunga Primary School,Soroti,Eastern,Primary,Urban,Government,False
+P00188,Hope Nyendo Primary School,Hoima,Western,Primary,Rural,Government,False
+P00189,St. Mary's Nagongera Primary School,Kampala,Central,Primary,Urban,Government,False
+P00190,Seventh-day Adventist Kyotera Primary School,Lira,Northern,Primary,Rural,Government-aided,False
+P00191,Mixed Wobulenzi Primary School,Kabale,Western,Primary,Rural,Government-aided,False
+P00192,St. Joseph's Kigorobya Primary School,Mbale,Eastern,Primary,Rural,Government,False
+S00193,Uganda Martyrs Mpigi Secondary School,Mbarara,Western,Secondary,Urban,Government,False
+P00194,Kings Nakaloke Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00195,Integrated Rwanyamahembe Primary School,Soroti,Eastern,Primary,Urban,Government,False
+P00196,Community Koro Primary School,Hoima,Western,Primary,Rural,Government,False
+P00197,Muslim Arapai Primary School,Arua,Northern,Primary,Rural,Government,True
+S00198,Hope Koro Secondary School,Moroto,Northern,Secondary,Urban,Government-aided,False
+S00199,Model Nakivale Secondary School,Mbarara,Western,Secondary,Rural,Government,False
+P00200,St. Kizito Layibi Primary School,Hoima,Western,Primary,Rural,Government,False
+P00201,Kings Bardege Primary School,Kotido,Northern,Primary,Rural,Government,False
+P00202,Bishop Busunju Primary School,Mbale,Eastern,Primary,Rural,Government,False
+P00203,Kings Nakawa Primary School,Moroto,Northern,Primary,Rural,Government,False
+S00204,Model Busembatia Secondary School,Luwero,Central,Secondary,Rural,Government,False
+P00205,Kings Rugaaga Primary School,Mukono,Central,Primary,Urban,Government-aided,False
+P00206,Model Kayunga Primary School,Masaka,Central,Primary,Rural,Government,False
+P00207,Community Ntenjeru Primary School,Jinja,Eastern,Primary,Urban,Government,False
+P00208,Community Kitwe Primary School,Moroto,Northern,Primary,Rural,Government,False
+S00209,Kings Nagongera Secondary School,Soroti,Eastern,Secondary,Rural,Government,False
+P00210,Integrated Budondo Primary School,Lira,Northern,Primary,Rural,Government-aided,False
+S00211,St. Mary's Kisinga Secondary School,Hoima,Western,Secondary,Rural,Government,False
+P00212,Community Budondo Primary School,Mbarara,Western,Primary,Rural,Government,False
+P00213,Mother Kevin Layibi Primary School,Iganga,Eastern,Primary,Rural,Government,False
+S00214,Mother Kevin Bukoto Secondary School,Kabale,Western,Secondary,Urban,Government,False
+S00215,Community Bugambe Secondary School,Isingiro,Western,Secondary,Rural,Government,True
+S00216,Hope Kalagala Secondary School,Mbale,Eastern,Secondary,Urban,Government,False
+S00217,Seventh-day Adventist Kireka Secondary School,Adjumani,Northern,Secondary,Rural,Government,True
+P00218,Bishop Rugaaga Primary School,Isingiro,Western,Primary,Rural,Government,True
+P00219,Muslim Nadunget Primary School,Kabale,Western,Primary,Rural,Government,False
+P00220,St. Mary's Busaana Primary School,Moroto,Northern,Primary,Rural,Government,False
+P00221,Kings Nagongera Primary School,Mukono,Central,Primary,Rural,Government,False
+P00222,Model Arapai Primary School,Soroti,Eastern,Primary,Rural,Government,False
+S00223,St. Kizito Nagongera Secondary School,Kabale,Western,Secondary,Rural,Government,False
+P00224,Bishop Wobulenzi Primary School,Isingiro,Western,Primary,Rural,Government-aided,True
+P00225,Kings Kireka Primary School,Mukono,Central,Primary,Rural,Government,False
+P00226,St. Joseph's Kisaasi Primary School,Kampala,Central,Primary,Urban,Government,False
+P00227,St. Joseph's Rugashari Primary School,Kabale,Western,Primary,Urban,Government-aided,False
+S00228,St. Kizito Ober Secondary School,Gulu,Northern,Secondary,Urban,Government,False
+S00229,Muslim Kisinga Secondary School,Jinja,Eastern,Secondary,Rural,Government,False
+P00230,Seventh-day Adventist Kisinga Primary School,Mbale,Eastern,Primary,Urban,Government,False
+P00231,St. Mary's Muhorro Primary School,Wakiso,Central,Primary,Urban,Government,False
+P00232,Uganda Martyrs Koro Primary School,Kagadi,Western,Primary,Rural,Government,True
+S00233,St. Charles Lwanga Kyotera Secondary School,Kasese,Western,Secondary,Rural,Government,False
+P00234,St. Mary's Katikekile Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00235,Light Kakoba Primary School,Kabale,Western,Primary,Urban,Government,False
+P00236,St. Joseph's Muhorro Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00237,St. Peter's Nagongera Primary School,Mbale,Eastern,Primary,Rural,Government,False
+P00238,Church of Uganda Lwemiyaga Primary School,Moroto,Northern,Primary,Urban,Government,False
+S00239,Integrated Oli Secondary School,Luwero,Central,Secondary,Rural,Government-aided,False
+P00240,St. Charles Lwanga Kyotera Primary School,Wakiso,Central,Primary,Urban,Government,False
+P00241,St. Joseph's Bardege Primary School,Masaka,Central,Primary,Urban,Government,False
+S00242,Mother Kevin Gweri Secondary School,Mukono,Central,Secondary,Urban,Government,False
+P00243,St. Kizito Nyendo Primary School,Mbale,Eastern,Primary,Rural,Government-aided,False
+P00244,St. Mary's Kakiri Primary School,Hoima,Western,Primary,Urban,Government,False
+S00245,St. Joseph's Muhorro Secondary School,Mukono,Central,Secondary,Rural,Government,False
+P00246,St. Joseph's Mulanda Primary School,Kagadi,Western,Primary,Rural,Government-aided,True
+S00247,Integrated Ntenjeru Secondary School,Arua,Northern,Secondary,Urban,Government,True
+S00248,Integrated Nakapelimoru Secondary School,Lira,Northern,Secondary,Rural,Government,False
+P00249,Integrated Kitwe Primary School,Iganga,Eastern,Primary,Urban,Government,False
+P00250,Mother Kevin Mpigi Primary School,Mbale,Eastern,Primary,Rural,Government-aided,False
+P00251,Hope Katikekile Primary School,Mbale,Eastern,Primary,Rural,Government,False
+P00252,Hope Arapai Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00253,Hope Ober Primary School,Mukono,Central,Primary,Rural,Government,False
+S00254,Muslim Muhorro Secondary School,Arua,Northern,Secondary,Rural,Government-aided,True
+P00255,Seventh-day Adventist Kayunga Primary School,Arua,Northern,Primary,Urban,Government,True
+P00256,Seventh-day Adventist Kisaasi Primary School,Hoima,Western,Primary,Urban,Government,False
+P00257,St. Peter's Rugashari Primary School,Arua,Northern,Primary,Rural,Government,True
+P00258,Light Mulanda Primary School,Lira,Northern,Primary,Rural,Government-aided,False
+P00259,St. Kizito Bugambe Primary School,Mbale,Eastern,Primary,Urban,Government,False
+S00260,Mixed Kyotera Secondary School,Gulu,Northern,Secondary,Rural,Government,False
+P00261,Muslim Pajulu Primary School,Kasese,Western,Primary,Urban,Government,False
+P00262,Light Adekokwok Primary School,Kagadi,Western,Primary,Rural,Government,True
+S00263,Community Bumbobi Secondary School,Mukono,Central,Secondary,Rural,Government-aided,False
+P00264,St. Kizito Kabingo Primary School,Kampala,Central,Primary,Urban,Government,False
+P00265,Church of Uganda Oli Primary School,Moroto,Northern,Primary,Rural,Government,False
+P00266,St. Charles Lwanga Arapai Primary School,Masaka,Central,Primary,Urban,Government,False
+P00267,St. Kizito Ntenjeru Primary School,Hoima,Western,Primary,Rural,Government,False
+S00268,Mother Kevin Bardege Secondary School,Adjumani,Northern,Secondary,Rural,Government,True
+P00269,St. Charles Lwanga Kasawo Primary School,Kampala,Central,Primary,Rural,Government,False
+P00270,Mother Kevin Kisaasi Primary School,Kotido,Northern,Primary,Rural,Government-aided,False
+P00271,St. Mary's Mabaale Primary School,Kabale,Western,Primary,Urban,Government,False
+S00272,Community Ober Secondary School,Gulu,Northern,Secondary,Rural,Government,False
+S00273,Integrated Kyotera Secondary School,Wakiso,Central,Secondary,Urban,Government,False
+P00274,St. Peter's Rubaya Primary School,Kagadi,Western,Primary,Rural,Government-aided,True
+S00275,Seventh-day Adventist Busunju Secondary School,Kagadi,Western,Secondary,Rural,Government,True
+P00276,Uganda Martyrs Ntenjeru Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00277,Kings Gweri Primary School,Lira,Northern,Primary,Rural,Government,False
+P00278,Model Pece Primary School,Wakiso,Central,Primary,Rural,Government-aided,False
+P00279,Mixed Nyendo Primary School,Adjumani,Northern,Primary,Rural,Government-aided,True
+P00280,Mixed Ntenjeru Primary School,Masaka,Central,Primary,Rural,Government,False
+P00281,St. Peter's Kyotera Primary School,Kampala,Central,Primary,Urban,Government,False
+P00282,Integrated Nyendo Primary School,Hoima,Western,Primary,Rural,Government-aided,False
+S00283,St. Peter's Arapai Secondary School,Adjumani,Northern,Secondary,Rural,Government,True
+P00284,Mixed Adekokwok Primary School,Masaka,Central,Primary,Rural,Government,False
+P00285,Uganda Martyrs Nakivale Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00286,Light Kalagala Primary School,Soroti,Eastern,Primary,Rural,Government-aided,False
+P00287,Muslim Pakele Primary School,Luwero,Central,Primary,Rural,Government,False
+S00288,Muslim Pajulu Secondary School,Soroti,Eastern,Secondary,Rural,Government,False
+P00289,Community Rwanyamahembe Primary School,Wakiso,Central,Primary,Urban,Government,False
+P00290,Kings Oli Primary School,Kagadi,Western,Primary,Rural,Government,True
+P00291,Light Bardege Primary School,Kabale,Western,Primary,Rural,Government,False
+P00292,St. Kizito Rugaaga Primary School,Kabale,Western,Primary,Rural,Government,False
+P00293,Seventh-day Adventist Kyangwali Primary School,Hoima,Western,Primary,Rural,Government,False
+P00294,Church of Uganda Kisinga Primary School,Kotido,Northern,Primary,Rural,Government,False
+P00295,Model Namutumba Primary School,Luwero,Central,Primary,Rural,Government,False
+P00296,St. Kizito Nakaloke Primary School,Hoima,Western,Primary,Urban,Government,False
+S00297,Mixed Bombo Secondary School,Kasese,Western,Secondary,Rural,Government,False
+P00298,Bishop Nagongera Primary School,Lira,Northern,Primary,Rural,Government,False
+P00299,St. Kizito Pajulu Primary School,Gulu,Northern,Primary,Urban,Government,False
+S00300,St. Kizito Muhorro Secondary School,Mbarara,Western,Secondary,Rural,Government,False
+P00301,Mother Kevin Ober Primary School,Mbale,Eastern,Primary,Rural,Government,False
+P00302,Mother Kevin Busunju Primary School,Mbarara,Western,Primary,Urban,Government,False
+P00303,Muslim Kitswamba Primary School,Iganga,Eastern,Primary,Rural,Government-aided,False
+P00304,Seventh-day Adventist Busaana Primary School,Lira,Northern,Primary,Rural,Government,False
+S00305,Mother Kevin Koro Secondary School,Kasese,Western,Secondary,Rural,Government,False
+P00306,St. Charles Lwanga Layibi Primary School,Kampala,Central,Primary,Urban,Government,False
+S00307,Community Bugembe Secondary School,Gulu,Northern,Secondary,Urban,Government,False
+S00308,St. Peter's Kiboga Secondary School,Kabale,Western,Secondary,Rural,Government,False
+P00309,St. Kizito Arapai Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00310,Model Namugongo Primary School,Iganga,Eastern,Primary,Rural,Government-aided,False
+S00311,Community Kyotera Secondary School,Tororo,Eastern,Secondary,Rural,Government,False
+P00312,Model Wobulenzi Primary School,Kabale,Western,Primary,Rural,Government,False
+P00313,Church of Uganda Namutumba Primary School,Kabale,Western,Primary,Rural,Government,False
+P00314,Church of Uganda Adekokwok Primary School,Soroti,Eastern,Primary,Rural,Government-aided,False
+P00315,Mother Kevin Busaana Primary School,Masaka,Central,Primary,Rural,Government,False
+P00316,Model Bweyogerere Primary School,Masaka,Central,Primary,Rural,Government,False
+P00317,Uganda Martyrs Kyotera Primary School,Mbarara,Western,Primary,Urban,Government,False
+S00318,Model Kabingo Secondary School,Lira,Northern,Secondary,Rural,Government-aided,False
+P00319,St. Joseph's Budondo Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00320,St. Peter's Nyendo Primary School,Mbarara,Western,Primary,Rural,Government,False
+P00321,Uganda Martyrs Lwemiyaga Primary School,Soroti,Eastern,Primary,Rural,Government-aided,False
+P00322,Muslim Layibi Primary School,Jinja,Eastern,Primary,Urban,Government,False
+P00323,St. Joseph's Kalagala Primary School,Kabale,Western,Primary,Urban,Government,False
+P00324,Seventh-day Adventist Rugashari Primary School,Isingiro,Western,Primary,Rural,Government-aided,True
+P00325,St. Joseph's Nyamitanga Primary School,Jinja,Eastern,Primary,Rural,Government,False
+S00326,St. Joseph's Bwera Secondary School,Mukono,Central,Secondary,Rural,Government,False
+P00327,St. Peter's Kisinga Primary School,Kasese,Western,Primary,Rural,Government,False
+P00328,Muslim Rengen Primary School,Mukono,Central,Primary,Rural,Government,False
+S00329,Model Bwera Secondary School,Isingiro,Western,Secondary,Rural,Government,True
+P00330,St. Mary's Rubaya Primary School,Gulu,Northern,Primary,Rural,Government-aided,False
+P00331,St. Joseph's Busaana Primary School,Kagadi,Western,Primary,Rural,Government,True
+S00332,Church of Uganda Adekokwok Secondary School,Tororo,Eastern,Secondary,Rural,Government-aided,False
+P00333,Kings Nakivale Primary School,Kasese,Western,Primary,Rural,Government-aided,False
+P00334,Kings Katikekile Primary School,Kampala,Central,Primary,Urban,Government,False
+P00335,Model Kisaasi Primary School,Wakiso,Central,Primary,Rural,Government,False
+P00336,Muslim Busembatia Primary School,Hoima,Western,Primary,Rural,Government-aided,False
+S00337,Muslim Dzaipi Secondary School,Mbarara,Western,Secondary,Urban,Government,False
+P00338,St. Kizito Rubaya Primary School,Jinja,Eastern,Primary,Urban,Government,False
+P00339,St. Peter's Koro Primary School,Mbarara,Western,Primary,Rural,Government,False
+S00340,St. Joseph's Arapai Secondary School,Masaka,Central,Secondary,Rural,Government,False
+S00341,Community Buwama Secondary School,Mukono,Central,Secondary,Rural,Government,False
+P00342,Uganda Martyrs Kakiri Primary School,Luwero,Central,Primary,Urban,Government,False
+P00343,Muslim Muhorro Primary School,Kagadi,Western,Primary,Rural,Government,True
+P00344,Kings Rwanyamahembe Primary School,Mbarara,Western,Primary,Rural,Government,False
+P00345,Uganda Martyrs Oli Primary School,Kotido,Northern,Primary,Rural,Government,False
+P00346,Model Busembatia Primary School,Isingiro,Western,Primary,Rural,Government-aided,True
+P00347,Mixed Bweyogerere Primary School,Iganga,Eastern,Primary,Rural,Government,False
+P00348,Seventh-day Adventist Buwama Primary School,Iganga,Eastern,Primary,Rural,Government,False
+P00349,Kings Nyamitanga Primary School,Arua,Northern,Primary,Rural,Government,True
+P00350,Seventh-day Adventist Rugaaga Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00351,St. Kizito Bweyogerere Primary School,Wakiso,Central,Primary,Urban,Government,False
+P00352,St. Charles Lwanga Nadunget Primary School,Soroti,Eastern,Primary,Rural,Government,False
+P00353,Community Mpigi Primary School,Lira,Northern,Primary,Rural,Government,False
+P00354,St. Peter's Kireka Primary School,Gulu,Northern,Primary,Rural,Government,False
+S00355,Church of Uganda Oli Secondary School,Lira,Northern,Secondary,Rural,Government-aided,False
+P00356,St. Peter's Nansana Primary School,Soroti,Eastern,Primary,Rural,Government,False
+S00357,Community Kisaasi Secondary School,Soroti,Eastern,Secondary,Rural,Government,False
+S00358,St. Kizito Nyamitanga Secondary School,Luwero,Central,Secondary,Urban,Government,False
+P00359,St. Peter's Bugembe Primary School,Adjumani,Northern,Primary,Rural,Government-aided,True
+S00360,Mother Kevin Busaana Secondary School,Lira,Northern,Secondary,Rural,Government,False
+P00361,Seventh-day Adventist Rengen Primary School,Jinja,Eastern,Primary,Urban,Government-aided,False
+P00362,St. Kizito Mpigi Primary School,Kagadi,Western,Primary,Rural,Government,True
+S00363,Light Pece Secondary School,Gulu,Northern,Secondary,Rural,Government-aided,False
+S00364,Hope Namutumba Secondary School,Kagadi,Western,Secondary,Rural,Government,True
+P00365,Church of Uganda Rwanyamahembe Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00366,Muslim Busunju Primary School,Mbarara,Western,Primary,Urban,Government,False
+P00367,St. Joseph's Kitswamba Primary School,Kabale,Western,Primary,Rural,Government,False
+P00368,Bishop Nakivale Primary School,Kampala,Central,Primary,Urban,Government,False
+P00369,Integrated Nakawa Primary School,Wakiso,Central,Primary,Urban,Government-aided,False
+P00370,Community Pece Primary School,Luwero,Central,Primary,Rural,Government,False
+S00371,Muslim Bombo Secondary School,Isingiro,Western,Secondary,Urban,Government-aided,True
+P00372,Integrated Nakivale Primary School,Gulu,Northern,Primary,Urban,Government,False
+S00373,Church of Uganda Bumbobi Secondary School,Arua,Northern,Secondary,Rural,Government,True
+P00374,St. Joseph's Arapai Primary School,Mbale,Eastern,Primary,Urban,Government,False
+P00375,Seventh-day Adventist Bugambe Primary School,Kampala,Central,Primary,Urban,Government-aided,False
+P00376,Seventh-day Adventist Kakoba Primary School,Kotido,Northern,Primary,Rural,Government,False
+P00377,St. Peter's Layibi Primary School,Kampala,Central,Primary,Urban,Government,False
+S00378,Church of Uganda Mpigi Secondary School,Kabale,Western,Secondary,Rural,Government,False
+S00379,Mixed Kitswamba Secondary School,Hoima,Western,Secondary,Urban,Government-aided,False
+S00380,Integrated Bweyogerere Secondary School,Kasese,Western,Secondary,Rural,Government-aided,False
+P00381,Muslim Wobulenzi Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00382,Muslim Oli Primary School,Wakiso,Central,Primary,Rural,Government,False
+S00383,St. Mary's Gweri Secondary School,Iganga,Eastern,Secondary,Rural,Government,False
+P00384,Muslim Bwera Primary School,Masaka,Central,Primary,Rural,Government,False
+P00385,Church of Uganda Nyamitanga Primary School,Kabale,Western,Primary,Rural,Government-aided,False
+P00386,St. Charles Lwanga Bweyogerere Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00387,Model Kisinga Primary School,Iganga,Eastern,Primary,Rural,Government,False
+S00388,Kings Mabaale Secondary School,Iganga,Eastern,Secondary,Rural,Government,False
+P00389,Mother Kevin Kiboga Primary School,Hoima,Western,Primary,Urban,Government,False
+P00390,St. Peter's Namugongo Primary School,Mukono,Central,Primary,Rural,Government,False
+P00391,Bishop Nakaloke Primary School,Mukono,Central,Primary,Rural,Government,False
+P00392,Model Kakiri Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00393,Model Kyangwali Primary School,Jinja,Eastern,Primary,Urban,Government,False
+P00394,Seventh-day Adventist Pakele Primary School,Gulu,Northern,Primary,Urban,Government,False
+P00395,Mixed Kayunga Primary School,Tororo,Eastern,Primary,Rural,Government,False
+S00396,Model Kigorobya Secondary School,Arua,Northern,Secondary,Rural,Government,True
+S00397,Mother Kevin Pece Secondary School,Hoima,Western,Secondary,Urban,Government,False
+P00398,Uganda Martyrs Nakawa Primary School,Mukono,Central,Primary,Rural,Government,False
+P00399,St. Peter's Ntenjeru Primary School,Kabale,Western,Primary,Rural,Government,False
+P00400,Hope Namutumba Primary School,Mukono,Central,Primary,Rural,Government,False
+P00401,Hope Ntenjeru Primary School,Wakiso,Central,Primary,Rural,Government,False
+S00402,St. Kizito Rugashari Secondary School,Gulu,Northern,Secondary,Rural,Government,False
+S00403,Uganda Martyrs Kisaasi Secondary School,Gulu,Northern,Secondary,Urban,Government,False
+P00404,Muslim Rugaaga Primary School,Luwero,Central,Primary,Urban,Government,False
+P00405,St. Charles Lwanga Oli Primary School,Mbale,Eastern,Primary,Rural,Government,False
+P00406,Church of Uganda Ofua Primary School,Kabale,Western,Primary,Rural,Government,False
+P00407,Kings Kyangwali Primary School,Jinja,Eastern,Primary,Urban,Government-aided,False
+P00408,Community Busaana Primary School,Arua,Northern,Primary,Rural,Government,True
+P00409,Integrated Bombo Primary School,Luwero,Central,Primary,Rural,Government,False
+S00410,Bishop Kisaasi Secondary School,Kampala,Central,Secondary,Urban,Government,False
+P00411,Mother Kevin Nakaloke Primary School,Jinja,Eastern,Primary,Urban,Government,False
+P00412,Mother Kevin Mulanda Primary School,Mbale,Eastern,Primary,Rural,Government,False
+P00413,Church of Uganda Busaana Primary School,Kampala,Central,Primary,Urban,Government-aided,False
+P00414,Model Mabaale Primary School,Gulu,Northern,Primary,Rural,Government-aided,False
+S00415,Model Nagongera Secondary School,Soroti,Eastern,Secondary,Rural,Government-aided,False
+S00416,St. Mary's Nansana Secondary School,Mukono,Central,Secondary,Rural,Government,False
+S00417,Integrated Kakoba Secondary School,Kampala,Central,Secondary,Urban,Government-aided,False
+P00418,Mixed Kisaasi Primary School,Mukono,Central,Primary,Rural,Government,False
+P00419,St. Mary's Kiboga Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00420,St. Mary's Bardege Primary School,Kasese,Western,Primary,Rural,Government,False
+P00421,Church of Uganda Katikekile Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00422,St. Mary's Kigorobya Primary School,Kabale,Western,Primary,Rural,Government-aided,False
+P00423,Church of Uganda Bombo Primary School,Kabale,Western,Primary,Rural,Government-aided,False
+P00424,Light Kakiri Primary School,Arua,Northern,Primary,Rural,Government,True
+P00425,St. Mary's Kireka Primary School,Kotido,Northern,Primary,Rural,Government,False
+P00426,Bishop Kyotera Primary School,Jinja,Eastern,Primary,Urban,Government,False
+P00427,St. Charles Lwanga Kalagala Primary School,Arua,Northern,Primary,Rural,Government,True
+P00428,Bishop Pajulu Primary School,Kagadi,Western,Primary,Rural,Government-aided,True
+P00429,Mother Kevin Nagongera Primary School,Wakiso,Central,Primary,Rural,Government,False
+P00430,Muslim Lwemiyaga Primary School,Soroti,Eastern,Primary,Urban,Government,False
+P00431,St. Peter's Nakivale Primary School,Kotido,Northern,Primary,Urban,Government,False
+P00432,Mixed Kisinga Primary School,Adjumani,Northern,Primary,Rural,Government-aided,True
+P00433,Mixed Dzaipi Primary School,Mukono,Central,Primary,Urban,Government,False
+P00434,Seventh-day Adventist Ober Primary School,Wakiso,Central,Primary,Urban,Government,False
+P00435,Bishop Arapai Primary School,Jinja,Eastern,Primary,Urban,Government,False
+P00436,Bishop Kasawo Primary School,Mbarara,Western,Primary,Rural,Government,False
+S00437,Community Bardege Secondary School,Kasese,Western,Secondary,Urban,Government,False
+P00438,St. Kizito Katikekile Primary School,Kagadi,Western,Primary,Urban,Government,True
+P00439,St. Charles Lwanga Kitswamba Primary School,Mbarara,Western,Primary,Rural,Government-aided,False
+P00440,Community Bugembe Primary School,Kasese,Western,Primary,Rural,Government-aided,False
+P00441,Light Arapai Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00442,Community Kitswamba Primary School,Masaka,Central,Primary,Rural,Government,False
+S00443,Church of Uganda Kakoba Secondary School,Iganga,Eastern,Secondary,Rural,Government,False
+P00444,Hope Bwera Primary School,Iganga,Eastern,Primary,Rural,Government-aided,False
+P00445,Mixed Pece Primary School,Mbarara,Western,Primary,Rural,Government,False
+P00446,Seventh-day Adventist Lwemiyaga Primary School,Gulu,Northern,Primary,Rural,Government-aided,False
+P00447,Bishop Bombo Primary School,Wakiso,Central,Primary,Urban,Government,False
+S00448,Hope Kireka Secondary School,Lira,Northern,Secondary,Urban,Government,False
+P00449,Kings Nyendo Primary School,Wakiso,Central,Primary,Rural,Government,False
+P00450,St. Peter's Adekokwok Primary School,Arua,Northern,Primary,Rural,Government-aided,True
+P00451,Uganda Martyrs Kitwe Primary School,Mukono,Central,Primary,Rural,Government,False
+P00452,Community Kireka Primary School,Arua,Northern,Primary,Urban,Government,True
+P00453,Community Mabaale Primary School,Jinja,Eastern,Primary,Urban,Government,False
+P00454,Model Budondo Primary School,Kampala,Central,Primary,Urban,Government,False
+S00455,St. Mary's Ofua Secondary School,Soroti,Eastern,Secondary,Rural,Government-aided,False
+S00456,Kings Pajulu Secondary School,Luwero,Central,Secondary,Urban,Government-aided,False
+P00457,Integrated Bardege Primary School,Moroto,Northern,Primary,Rural,Government,False
+P00458,Community Bumbobi Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00459,Uganda Martyrs Kakoba Primary School,Mbale,Eastern,Primary,Rural,Government,False
+S00460,St. Kizito Wobulenzi Secondary School,Moroto,Northern,Secondary,Rural,Government,False
+S00461,Mother Kevin Kisinga Secondary School,Kampala,Central,Secondary,Rural,Government,False
+S00462,Church of Uganda Bukoto Secondary School,Arua,Northern,Secondary,Rural,Government,True
+P00463,Seventh-day Adventist Nakapelimoru Primary School,Kagadi,Western,Primary,Rural,Government,True
+S00464,Uganda Martyrs Busembatia Secondary School,Mbarara,Western,Secondary,Rural,Government,False
+P00465,Muslim Kabingo Primary School,Iganga,Eastern,Primary,Rural,Government-aided,False
+P00466,Mother Kevin Nansana Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00467,St. Joseph's Kyotera Primary School,Gulu,Northern,Primary,Rural,Government,False
+S00468,St. Joseph's Kireka Secondary School,Mukono,Central,Secondary,Rural,Government,False
+S00469,Light Rubaya Secondary School,Adjumani,Northern,Secondary,Rural,Government,True
+P00470,St. Joseph's Nakapelimoru Primary School,Iganga,Eastern,Primary,Rural,Government,False
+S00471,Community Nadunget Secondary School,Soroti,Eastern,Secondary,Rural,Government,False
+P00472,Mixed Rengen Primary School,Arua,Northern,Primary,Rural,Government,True
+P00473,Kings Kigorobya Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00474,St. Joseph's Namutumba Primary School,Gulu,Northern,Primary,Urban,Government,False
+P00475,St. Kizito Nakapelimoru Primary School,Kasese,Western,Primary,Urban,Government,False
+S00476,Hope Nakapelimoru Secondary School,Kotido,Northern,Secondary,Rural,Government,False
+S00477,Mother Kevin Pakele Secondary School,Soroti,Eastern,Secondary,Rural,Government,False
+P00478,Light Kayunga Primary School,Kampala,Central,Primary,Urban,Government,False
+P00479,Integrated Kyangwali Primary School,Jinja,Eastern,Primary,Urban,Government,False
+S00480,Uganda Martyrs Namugongo Secondary School,Arua,Northern,Secondary,Rural,Government-aided,True
+P00481,Seventh-day Adventist Nyendo Primary School,Kasese,Western,Primary,Rural,Government-aided,False
+P00482,St. Charles Lwanga Muhorro Primary School,Lira,Northern,Primary,Rural,Government,False
+S00483,St. Joseph's Dzaipi Secondary School,Wakiso,Central,Secondary,Rural,Government,False
+P00484,Bishop Nansana Primary School,Soroti,Eastern,Primary,Urban,Government,False
+P00485,Light Nadunget Primary School,Kabale,Western,Primary,Rural,Government,False
+P00486,Model Nyamitanga Primary School,Luwero,Central,Primary,Rural,Government-aided,False
+S00487,Hope Muhorro Secondary School,Luwero,Central,Secondary,Rural,Government,False
+P00488,St. Mary's Kasawo Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00489,Integrated Pakele Primary School,Mbarara,Western,Primary,Urban,Government,False
+P00490,St. Peter's Dzaipi Primary School,Soroti,Eastern,Primary,Rural,Government,False
+P00491,Bishop Ofua Primary School,Kagadi,Western,Primary,Rural,Government,True
+P00492,Hope Nakawa Primary School,Hoima,Western,Primary,Rural,Government,False
+P00493,Seventh-day Adventist Kabingo Primary School,Soroti,Eastern,Primary,Rural,Government,False
+P00494,St. Charles Lwanga Kisaasi Primary School,Gulu,Northern,Primary,Rural,Government,False
+S00495,Seventh-day Adventist Katikekile Secondary School,Adjumani,Northern,Secondary,Urban,Government,True
+P00496,Bishop Kyanamira Primary School,Kabale,Western,Primary,Rural,Government-aided,False
+S00497,Mother Kevin Kireka Secondary School,Mukono,Central,Secondary,Urban,Government,False
+P00498,St. Joseph's Layibi Primary School,Kampala,Central,Primary,Urban,Government,False
+P00499,Integrated Bumbobi Primary School,Kasese,Western,Primary,Urban,Government-aided,False
+P00500,Church of Uganda Kayunga Primary School,Wakiso,Central,Primary,Rural,Government,False
+P00501,St. Joseph's Wobulenzi Primary School,Moroto,Northern,Primary,Rural,Government,False
+P00502,Kings Kiboga Primary School,Jinja,Eastern,Primary,Urban,Government-aided,False
+S00503,St. Peter's Ofua Secondary School,Lira,Northern,Secondary,Rural,Government,False
+S00504,Mother Kevin Kiboga Secondary School,Kabale,Western,Secondary,Rural,Government-aided,False
+S00505,Community Katikekile Secondary School,Jinja,Eastern,Secondary,Rural,Government,False
+P00506,Integrated Kiboga Primary School,Iganga,Eastern,Primary,Urban,Government,False
+P00507,Bishop Muhorro Primary School,Gulu,Northern,Primary,Rural,Government,False
+S00508,Kings Kitwe Secondary School,Kotido,Northern,Secondary,Rural,Government,False
+P00509,St. Mary's Rugaaga Primary School,Kasese,Western,Primary,Rural,Government-aided,False
+P00510,St. Kizito Kisinga Primary School,Kagadi,Western,Primary,Rural,Government,True
+P00511,Muslim Nansana Primary School,Hoima,Western,Primary,Rural,Government,False
+P00512,Uganda Martyrs Pajulu Primary School,Kabale,Western,Primary,Rural,Government-aided,False
+P00513,St. Kizito Oli Primary School,Kasese,Western,Primary,Rural,Government,False
+P00514,Kings Rengen Primary School,Soroti,Eastern,Primary,Rural,Government,False
+S00515,Seventh-day Adventist Kyangwali Secondary School,Lira,Northern,Secondary,Rural,Government-aided,False
+P00516,Integrated Kisinga Primary School,Luwero,Central,Primary,Rural,Government,False
+P00517,St. Peter's Kayunga Primary School,Moroto,Northern,Primary,Rural,Government,False
+S00518,Uganda Martyrs Kalagala Secondary School,Kasese,Western,Secondary,Rural,Government-aided,False
+P00519,Mixed Kabingo Primary School,Kampala,Central,Primary,Urban,Government,False
+S00520,St. Mary's Oli Secondary School,Mbale,Eastern,Secondary,Rural,Government-aided,False
+P00521,Integrated Ntenjeru Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00522,Hope Bugembe Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00523,Light Kyangwali Primary School,Kagadi,Western,Primary,Rural,Government,True
+P00524,Mixed Kigorobya Primary School,Tororo,Eastern,Primary,Rural,Government,False
+S00525,Uganda Martyrs Katikekile Secondary School,Mbale,Eastern,Secondary,Urban,Government,False
+P00526,St. Joseph's Dzaipi Primary School,Jinja,Eastern,Primary,Urban,Government,False
+P00527,Muslim Bombo Primary School,Arua,Northern,Primary,Rural,Government,True
+S00528,Model Ofua Secondary School,Mbale,Eastern,Secondary,Urban,Government,False
+P00529,St. Joseph's Bweyogerere Primary School,Masaka,Central,Primary,Rural,Government-aided,False
+S00530,Muslim Rugaaga Secondary School,Isingiro,Western,Secondary,Rural,Government,True
+S00531,Church of Uganda Nagongera Secondary School,Adjumani,Northern,Secondary,Rural,Government,True
+P00532,Kings Kalagala Primary School,Hoima,Western,Primary,Rural,Government,False
+P00533,Seventh-day Adventist Nakivale Primary School,Kasese,Western,Primary,Rural,Government,False
+P00534,Integrated Nansana Primary School,Jinja,Eastern,Primary,Urban,Government,False
+P00535,Bishop Kabingo Primary School,Mbale,Eastern,Primary,Rural,Government,False
+P00536,Bishop Busaana Primary School,Hoima,Western,Primary,Rural,Government-aided,False
+P00537,St. Mary's Ofua Primary School,Arua,Northern,Primary,Rural,Government,True
+P00538,Seventh-day Adventist Mulanda Primary School,Arua,Northern,Primary,Rural,Government,True
+P00539,Uganda Martyrs Kyanamira Primary School,Luwero,Central,Primary,Urban,Government,False
+P00540,Model Nakapelimoru Primary School,Kampala,Central,Primary,Urban,Government,False
+P00541,St. Joseph's Oli Primary School,Hoima,Western,Primary,Rural,Government,False
+P00542,Mixed Koro Primary School,Kabale,Western,Primary,Rural,Government,False
+P00543,Hope Nakivale Primary School,Kabale,Western,Primary,Rural,Government,False
+P00544,Mother Kevin Pece Primary School,Mbale,Eastern,Primary,Rural,Government,False
+P00545,Mixed Budondo Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00546,Bishop Pece Primary School,Mbarara,Western,Primary,Rural,Government-aided,False
+S00547,St. Charles Lwanga Nakivale Secondary School,Iganga,Eastern,Secondary,Rural,Government,False
+P00548,Community Dzaipi Primary School,Mbarara,Western,Primary,Rural,Government,False
+P00549,Mixed Layibi Primary School,Mukono,Central,Primary,Urban,Government,False
+P00550,Light Koro Primary School,Hoima,Western,Primary,Rural,Government,False
+P00551,St. Peter's Namutumba Primary School,Jinja,Eastern,Primary,Urban,Government,False
+P00552,Uganda Martyrs Nansana Primary School,Gulu,Northern,Primary,Urban,Government,False
+P00553,St. Kizito Nakawa Primary School,Iganga,Eastern,Primary,Rural,Government-aided,False
+P00554,Mixed Nyamitanga Primary School,Mukono,Central,Primary,Urban,Government,False
+S00555,St. Kizito Busaana Secondary School,Mbale,Eastern,Secondary,Urban,Government,False
+S00556,St. Kizito Buwama Secondary School,Adjumani,Northern,Secondary,Urban,Government,True
+P00557,St. Peter's Rugaaga Primary School,Moroto,Northern,Primary,Rural,Government,False
+P00558,Kings Rubaya Primary School,Luwero,Central,Primary,Rural,Government-aided,False
+P00559,St. Charles Lwanga Gweri Primary School,Kampala,Central,Primary,Urban,Government,False
+P00560,Community Kiboga Primary School,Arua,Northern,Primary,Rural,Government,True
+P00561,Light Budondo Primary School,Lira,Northern,Primary,Urban,Government,False
+P00562,Hope Kalagala Primary School,Kagadi,Western,Primary,Rural,Government,True
+P00563,Seventh-day Adventist Kitwe Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00564,Muslim Bukoto Primary School,Mbarara,Western,Primary,Rural,Government,False
+S00565,Model Nakapelimoru Secondary School,Hoima,Western,Secondary,Rural,Government,False
+P00566,St. Peter's Rengen Primary School,Gulu,Northern,Primary,Urban,Government,False
+P00567,Light Ofua Primary School,Lira,Northern,Primary,Urban,Government-aided,False
+P00568,Integrated Nakaloke Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00569,St. Charles Lwanga Namugongo Primary School,Arua,Northern,Primary,Rural,Government,True
+P00570,Light Muhorro Primary School,Luwero,Central,Primary,Rural,Government,False
+P00571,Seventh-day Adventist Muhorro Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00572,Muslim Kakiri Primary School,Jinja,Eastern,Primary,Urban,Government,False
+P00573,Muslim Nakaloke Primary School,Mbarara,Western,Primary,Rural,Government,False
+P00574,St. Kizito Budondo Primary School,Hoima,Western,Primary,Rural,Government,False
+P00575,Uganda Martyrs Nagongera Primary School,Mbarara,Western,Primary,Rural,Government,False
+S00576,Seventh-day Adventist Adekokwok Secondary School,Jinja,Eastern,Secondary,Rural,Government,False
+P00577,St. Peter's Busaana Primary School,Wakiso,Central,Primary,Urban,Government,False
+P00578,St. Charles Lwanga Koro Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00579,Community Buwama Primary School,Kagadi,Western,Primary,Rural,Government,True
+P00580,Church of Uganda Kakoba Primary School,Kasese,Western,Primary,Rural,Government,False
+P00581,Muslim Namutumba Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00582,Kings Adekokwok Primary School,Soroti,Eastern,Primary,Rural,Government,False
+P00583,Muslim Kasawo Primary School,Tororo,Eastern,Primary,Rural,Government-aided,False
+S00584,Seventh-day Adventist Mulanda Secondary School,Kotido,Northern,Secondary,Rural,Government,False
+P00585,Bishop Kakiri Primary School,Arua,Northern,Primary,Rural,Government,True
+S00586,Light Nyendo Secondary School,Mbarara,Western,Secondary,Urban,Government,False
+S00587,Uganda Martyrs Buwama Secondary School,Gulu,Northern,Secondary,Rural,Government-aided,False
+P00588,Bishop Bweyogerere Primary School,Kagadi,Western,Primary,Urban,Government,True
+P00589,St. Joseph's Rugaaga Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00590,Kings Bumbobi Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00591,St. Charles Lwanga Rwanyamahembe Primary School,Kotido,Northern,Primary,Rural,Government,False
+P00592,Seventh-day Adventist Kalagala Primary School,Moroto,Northern,Primary,Rural,Government,False
+P00593,Community Kyotera Primary School,Iganga,Eastern,Primary,Rural,Government,False
+P00594,Community Kisaasi Primary School,Mukono,Central,Primary,Rural,Government,False
+S00595,St. Joseph's Bugambe Secondary School,Mbarara,Western,Secondary,Urban,Government,False
+P00596,St. Joseph's Kireka Primary School,Iganga,Eastern,Primary,Rural,Government-aided,False
+P00597,Kings Bombo Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00598,St. Kizito Kyotera Primary School,Arua,Northern,Primary,Urban,Government,True
+P00599,St. Charles Lwanga Nagongera Primary School,Wakiso,Central,Primary,Rural,Government-aided,False
+P00600,St. Joseph's Kakoba Primary School,Kagadi,Western,Primary,Rural,Government,True
+P00601,Integrated Kakoba Primary School,Mukono,Central,Primary,Urban,Government-aided,False
+P00602,St. Charles Lwanga Kabingo Primary School,Moroto,Northern,Primary,Rural,Government,False
+P00603,Seventh-day Adventist Mpigi Primary School,Kasese,Western,Primary,Urban,Government,False
+P00604,Hope Bweyogerere Primary School,Lira,Northern,Primary,Urban,Government,False
+P00605,Kings Kyotera Primary School,Kasese,Western,Primary,Rural,Government,False
+P00606,Model Ober Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00607,Kings Buwama Primary School,Mukono,Central,Primary,Rural,Government-aided,False
+S00608,St. Joseph's Bukoto Secondary School,Adjumani,Northern,Secondary,Rural,Government,True
+P00609,Hope Kigorobya Primary School,Mukono,Central,Primary,Urban,Government,False
+P00610,Mixed Namutumba Primary School,Mukono,Central,Primary,Urban,Government-aided,False
+P00611,Hope Kabingo Primary School,Mbarara,Western,Primary,Urban,Government,False
+P00612,St. Peter's Pakele Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00613,Bishop Gweri Primary School,Luwero,Central,Primary,Rural,Government,False
+P00614,St. Peter's Kakiri Primary School,Kasese,Western,Primary,Rural,Government,False
+S00615,Kings Oli Secondary School,Mbale,Eastern,Secondary,Rural,Government-aided,False
+P00616,Bishop Kyangwali Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00617,St. Mary's Bweyogerere Primary School,Iganga,Eastern,Primary,Urban,Government,False
+P00618,St. Joseph's Bugembe Primary School,Wakiso,Central,Primary,Urban,Government,False
+S00619,Light Kasawo Secondary School,Mbarara,Western,Secondary,Urban,Government,False
+P00620,St. Kizito Dzaipi Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00621,St. Mary's Namutumba Primary School,Mukono,Central,Primary,Urban,Government,False
+P00622,St. Peter's Pece Primary School,Luwero,Central,Primary,Rural,Government,False
+P00623,Mother Kevin Kitswamba Primary School,Kotido,Northern,Primary,Rural,Government,False
+P00624,St. Charles Lwanga Busembatia Primary School,Lira,Northern,Primary,Rural,Government-aided,False
+P00625,St. Peter's Mpigi Primary School,Kotido,Northern,Primary,Rural,Government-aided,False
+P00626,St. Charles Lwanga Kireka Primary School,Gulu,Northern,Primary,Urban,Government,False
+P00627,Kings Bukoto Primary School,Mukono,Central,Primary,Urban,Government,False
+S00628,Uganda Martyrs Rugashari Secondary School,Kotido,Northern,Secondary,Rural,Government,False
+P00629,St. Joseph's Kayunga Primary School,Kabale,Western,Primary,Rural,Government,False
+P00630,Uganda Martyrs Arapai Primary School,Kampala,Central,Primary,Urban,Government,False
+P00631,Model Muhorro Primary School,Kasese,Western,Primary,Rural,Government,False
+P00632,Integrated Kigorobya Primary School,Mukono,Central,Primary,Rural,Government,False
+P00633,St. Mary's Mulanda Primary School,Mbarara,Western,Primary,Urban,Government,False
+P00634,Church of Uganda Kabingo Primary School,Mbale,Eastern,Primary,Rural,Government,False
+P00635,Mixed Nakapelimoru Primary School,Iganga,Eastern,Primary,Rural,Government,False
+P00636,St. Kizito Busunju Primary School,Iganga,Eastern,Primary,Rural,Government,False
+P00637,St. Mary's Kalagala Primary School,Kasese,Western,Primary,Rural,Government,False
+P00638,Muslim Koro Primary School,Soroti,Eastern,Primary,Rural,Government-aided,False
+S00639,Muslim Nyendo Secondary School,Jinja,Eastern,Secondary,Rural,Government,False
+S00640,St. Peter's Namutumba Secondary School,Gulu,Northern,Secondary,Rural,Government,False
+S00641,Bishop Kisinga Secondary School,Moroto,Northern,Secondary,Urban,Government-aided,False
+P00642,St. Charles Lwanga Nakivale Primary School,Wakiso,Central,Primary,Rural,Government,False
+P00643,St. Kizito Pakele Primary School,Kabale,Western,Primary,Rural,Government,False
+P00644,St. Charles Lwanga Bumbobi Primary School,Gulu,Northern,Primary,Rural,Government,False
+S00645,St. Joseph's Rugashari Secondary School,Adjumani,Northern,Secondary,Urban,Government-aided,True
+P00646,Mother Kevin Kalagala Primary School,Mbale,Eastern,Primary,Rural,Government,False
+S00647,Model Katikekile Secondary School,Wakiso,Central,Secondary,Rural,Government,False
+P00648,St. Kizito Nagongera Primary School,Kagadi,Western,Primary,Urban,Government,True
+P00649,St. Mary's Kisaasi Primary School,Arua,Northern,Primary,Urban,Government,True
+P00650,Bishop Mulanda Primary School,Kasese,Western,Primary,Rural,Government-aided,False
+P00651,St. Mary's Nakawa Primary School,Moroto,Northern,Primary,Urban,Government,False
+S00652,Mother Kevin Nakaloke Secondary School,Soroti,Eastern,Secondary,Urban,Government,False
+P00653,Integrated Kasawo Primary School,Isingiro,Western,Primary,Rural,Government,True
+P00654,Mother Kevin Nadunget Primary School,Soroti,Eastern,Primary,Rural,Government,False
+S00655,Kings Katikekile Secondary School,Kabale,Western,Secondary,Rural,Government,False
+S00656,Muslim Kyanamira Secondary School,Kotido,Northern,Secondary,Rural,Government,False
+P00657,Seventh-day Adventist Ofua Primary School,Moroto,Northern,Primary,Rural,Government,False
+S00658,Mother Kevin Busunju Secondary School,Kampala,Central,Secondary,Urban,Government-aided,False
+S00659,Light Layibi Secondary School,Kotido,Northern,Secondary,Rural,Government,False
+P00660,St. Charles Lwanga Nakaloke Primary School,Kampala,Central,Primary,Urban,Government-aided,False
+S00661,St. Charles Lwanga Buwama Secondary School,Kotido,Northern,Secondary,Rural,Government,False
+P00662,Integrated Kitswamba Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00663,Hope Pece Primary School,Kasese,Western,Primary,Rural,Government,False
+S00664,St. Charles Lwanga Namugongo Secondary School,Luwero,Central,Secondary,Rural,Government,False
+P00665,Church of Uganda Bugembe Primary School,Lira,Northern,Primary,Rural,Government,False
+P00666,St. Charles Lwanga Bugembe Primary School,Luwero,Central,Primary,Rural,Government,False
+P00667,Bishop Rugashari Primary School,Lira,Northern,Primary,Rural,Government-aided,False
+P00668,Muslim Mpigi Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00669,St. Joseph's Lwemiyaga Primary School,Gulu,Northern,Primary,Rural,Government,False
+S00670,St. Mary's Pajulu Secondary School,Kagadi,Western,Secondary,Rural,Government-aided,True
+S00671,Bishop Bumbobi Secondary School,Iganga,Eastern,Secondary,Urban,Government,False
+P00672,St. Kizito Busembatia Primary School,Iganga,Eastern,Primary,Rural,Government,False
+S00673,Seventh-day Adventist Layibi Secondary School,Wakiso,Central,Secondary,Rural,Government,False
+S00674,St. Peter's Pajulu Secondary School,Hoima,Western,Secondary,Rural,Government,False
+S00675,St. Charles Lwanga Bweyogerere Secondary School,Iganga,Eastern,Secondary,Rural,Government,False
+S00676,Kings Kayunga Secondary School,Kagadi,Western,Secondary,Rural,Government,True
+P00677,Model Bukoto Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00678,Mother Kevin Nakivale Primary School,Jinja,Eastern,Primary,Urban,Government,False
+S00679,Church of Uganda Kyanamira Secondary School,Adjumani,Northern,Secondary,Rural,Government,True
+P00680,Muslim Nyamitanga Primary School,Luwero,Central,Primary,Rural,Government,False
+S00681,Mother Kevin Katikekile Secondary School,Soroti,Eastern,Secondary,Rural,Government-aided,False
+P00682,Model Kasawo Primary School,Moroto,Northern,Primary,Rural,Government,False
+P00683,Church of Uganda Muhorro Primary School,Tororo,Eastern,Primary,Urban,Government,False
+P00684,Community Nakawa Primary School,Isingiro,Western,Primary,Rural,Government-aided,True
+P00685,Kings Arapai Primary School,Luwero,Central,Primary,Rural,Government,False
+S00686,Light Nagongera Secondary School,Jinja,Eastern,Secondary,Urban,Government,False
+P00687,Uganda Martyrs Nyendo Primary School,Iganga,Eastern,Primary,Rural,Government-aided,False
+P00688,Bishop Bardege Primary School,Kasese,Western,Primary,Rural,Government,False
+P00689,Mixed Gweri Primary School,Mukono,Central,Primary,Rural,Government,False
+P00690,Light Rengen Primary School,Iganga,Eastern,Primary,Rural,Government,False
+P00691,Hope Bardege Primary School,Wakiso,Central,Primary,Urban,Government,False
+P00692,Mother Kevin Kayunga Primary School,Luwero,Central,Primary,Rural,Government,False
+P00693,Integrated Nadunget Primary School,Mbale,Eastern,Primary,Rural,Government,False
+P00694,Model Kiboga Primary School,Soroti,Eastern,Primary,Urban,Government,False
+P00695,Mixed Bwera Primary School,Arua,Northern,Primary,Urban,Government-aided,True
+S00696,Mixed Rugashari Secondary School,Mbarara,Western,Secondary,Rural,Government-aided,False
+S00697,St. Peter's Rwanyamahembe Secondary School,Kotido,Northern,Secondary,Rural,Government,False
+P00698,Church of Uganda Busembatia Primary School,Kabale,Western,Primary,Rural,Government,False
+S00699,St. Charles Lwanga Rengen Secondary School,Mbarara,Western,Secondary,Rural,Government,False
+S00700,St. Charles Lwanga Bwera Secondary School,Luwero,Central,Secondary,Rural,Government,False
+P00701,St. Mary's Rugashari Primary School,Soroti,Eastern,Primary,Urban,Government,False
+P00702,Model Nagongera Primary School,Wakiso,Central,Primary,Urban,Government,False
+P00703,St. Charles Lwanga Namutumba Primary School,Wakiso,Central,Primary,Urban,Government,False
+P00704,St. Charles Lwanga Mulanda Primary School,Hoima,Western,Primary,Rural,Government,False
+P00705,Mixed Pakele Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00706,St. Charles Lwanga Kigorobya Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00707,St. Charles Lwanga Mabaale Primary School,Moroto,Northern,Primary,Rural,Government-aided,False
+P00708,Uganda Martyrs Kasawo Primary School,Masaka,Central,Primary,Rural,Government,False
+P00709,Community Mulanda Primary School,Mbale,Eastern,Primary,Urban,Government,False
+P00710,Muslim Nakivale Primary School,Luwero,Central,Primary,Rural,Government,False
+P00711,Bishop Nyendo Primary School,Tororo,Eastern,Primary,Urban,Government,False
+P00712,St. Charles Lwanga Rugaaga Primary School,Luwero,Central,Primary,Urban,Government,False
+S00713,Mixed Busunju Secondary School,Hoima,Western,Secondary,Rural,Government,False
+P00714,St. Joseph's Nakaloke Primary School,Wakiso,Central,Primary,Urban,Government,False
+S00715,Church of Uganda Kisaasi Secondary School,Kabale,Western,Secondary,Rural,Government,False
+P00716,Integrated Mpigi Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00717,St. Joseph's Pece Primary School,Lira,Northern,Primary,Rural,Government,False
+S00718,Mother Kevin Kabingo Secondary School,Kampala,Central,Secondary,Urban,Government,False
+P00719,Light Pakele Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00720,Muslim Bardege Primary School,Kotido,Northern,Primary,Rural,Government,False
+P00721,Bishop Bugembe Primary School,Mbale,Eastern,Primary,Rural,Government-aided,False
+P00722,St. Mary's Oli Primary School,Soroti,Eastern,Primary,Urban,Government,False
+P00723,Muslim Mulanda Primary School,Moroto,Northern,Primary,Rural,Government,False
+P00724,Integrated Kakiri Primary School,Jinja,Eastern,Primary,Rural,Government-aided,False
+P00725,St. Peter's Nakawa Primary School,Tororo,Eastern,Primary,Rural,Government,False
+S00726,Mixed Oli Secondary School,Kotido,Northern,Secondary,Rural,Government-aided,False
+S00727,Integrated Mpigi Secondary School,Kampala,Central,Secondary,Urban,Government,False
+P00728,Mixed Mpigi Primary School,Mukono,Central,Primary,Rural,Government,False
+P00729,Muslim Kyotera Primary School,Iganga,Eastern,Primary,Urban,Government,False
+P00730,St. Joseph's Adekokwok Primary School,Kabale,Western,Primary,Rural,Government,False
+S00731,Community Muhorro Secondary School,Kabale,Western,Secondary,Rural,Government,False
+S00732,Muslim Ober Secondary School,Lira,Northern,Secondary,Rural,Government,False
+P00733,Bishop Buwama Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00734,St. Joseph's Buwama Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00735,St. Kizito Ofua Primary School,Arua,Northern,Primary,Urban,Government,True
+P00736,Kings Kakoba Primary School,Wakiso,Central,Primary,Urban,Government,False
+P00737,Mixed Bumbobi Primary School,Kasese,Western,Primary,Urban,Government,False
+S00738,St. Peter's Kireka Secondary School,Hoima,Western,Secondary,Rural,Government,False
+S00739,St. Joseph's Ober Secondary School,Kagadi,Western,Secondary,Rural,Government,True
+P00740,Mother Kevin Bweyogerere Primary School,Mukono,Central,Primary,Urban,Government,False
+P00741,Seventh-day Adventist Kasawo Primary School,Luwero,Central,Primary,Urban,Government,False
+P00742,Light Namugongo Primary School,Gulu,Northern,Primary,Urban,Government,False
+P00743,Church of Uganda Pece Primary School,Lira,Northern,Primary,Urban,Government,False
+P00744,St. Kizito Bugembe Primary School,Jinja,Eastern,Primary,Urban,Government,False
+S00745,Muslim Bardege Secondary School,Kagadi,Western,Secondary,Rural,Government,True
+P00746,Community Nansana Primary School,Iganga,Eastern,Primary,Urban,Government,False
+P00747,Hope Rugashari Primary School,Iganga,Eastern,Primary,Rural,Government,False
+P00748,Integrated Wobulenzi Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00749,Uganda Martyrs Mpigi Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00750,Integrated Koro Primary School,Arua,Northern,Primary,Rural,Government,True
+P00751,St. Kizito Lwemiyaga Primary School,Kotido,Northern,Primary,Rural,Government,False
+P00752,Church of Uganda Pajulu Primary School,Hoima,Western,Primary,Rural,Government-aided,False
+P00753,Uganda Martyrs Nadunget Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00754,Muslim Adekokwok Primary School,Mbale,Eastern,Primary,Rural,Government-aided,False
+S00755,Community Mpigi Secondary School,Soroti,Eastern,Secondary,Urban,Government,False
+P00756,Mother Kevin Gweri Primary School,Jinja,Eastern,Primary,Urban,Government,False
+P00757,Kings Rugashari Primary School,Hoima,Western,Primary,Rural,Government,False
+P00758,Model Kyanamira Primary School,Hoima,Western,Primary,Rural,Government,False
+P00759,Seventh-day Adventist Nakaloke Primary School,Arua,Northern,Primary,Rural,Government,True
+P00760,St. Kizito Nakivale Primary School,Kasese,Western,Primary,Rural,Government,False
+P00761,St. Kizito Rengen Primary School,Luwero,Central,Primary,Rural,Government,False
+P00762,Kings Bwera Primary School,Soroti,Eastern,Primary,Rural,Government,False
+S00763,St. Mary's Nyamitanga Secondary School,Gulu,Northern,Secondary,Rural,Government,False
+P00764,Church of Uganda Mabaale Primary School,Luwero,Central,Primary,Rural,Government,False
+P00765,St. Peter's Nyamitanga Primary School,Masaka,Central,Primary,Rural,Government,False
+P00766,Kings Lwemiyaga Primary School,Kasese,Western,Primary,Rural,Government,False
+P00767,Light Bugambe Primary School,Kotido,Northern,Primary,Rural,Government,False
+P00768,Mother Kevin Kitwe Primary School,Mbarara,Western,Primary,Rural,Government,False
+S00769,Church of Uganda Kiboga Secondary School,Lira,Northern,Secondary,Rural,Government,False
+P00770,Integrated Pajulu Primary School,Kagadi,Western,Primary,Rural,Government,True
+P00771,Mother Kevin Nakawa Primary School,Kasese,Western,Primary,Rural,Government,False
+P00772,St. Mary's Dzaipi Primary School,Kabale,Western,Primary,Rural,Government,False
+P00773,St. Joseph's Kabingo Primary School,Mbale,Eastern,Primary,Urban,Government,False
+P00774,Community Rengen Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00775,Seventh-day Adventist Dzaipi Primary School,Kasese,Western,Primary,Rural,Government,False
+P00776,St. Mary's Busembatia Primary School,Kabale,Western,Primary,Rural,Government,False
+P00777,Kings Busaana Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00778,Light Nakivale Primary School,Isingiro,Western,Primary,Rural,Government-aided,True
+P00779,Mother Kevin Pajulu Primary School,Kotido,Northern,Primary,Rural,Government-aided,False
+P00780,Uganda Martyrs Kireka Primary School,Isingiro,Western,Primary,Rural,Government,True
+P00781,Light Nakaloke Primary School,Wakiso,Central,Primary,Urban,Government,False
+S00782,St. Joseph's Kyangwali Secondary School,Mukono,Central,Secondary,Urban,Government,False
+P00783,Model Nyendo Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00784,Mother Kevin Kireka Primary School,Mbale,Eastern,Primary,Urban,Government-aided,False
+P00785,Model Mulanda Primary School,Moroto,Northern,Primary,Urban,Government,False
+S00786,Hope Katikekile Secondary School,Masaka,Central,Secondary,Rural,Government,False
+P00787,St. Charles Lwanga Adekokwok Primary School,Kagadi,Western,Primary,Rural,Government-aided,True
+P00788,Hope Muhorro Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00789,St. Charles Lwanga Rugashari Primary School,Gulu,Northern,Primary,Urban,Government,False
+S00790,Kings Wobulenzi Secondary School,Luwero,Central,Secondary,Rural,Government,False
+S00791,Mixed Nakawa Secondary School,Gulu,Northern,Secondary,Urban,Government,False
+P00792,Light Kabingo Primary School,Hoima,Western,Primary,Rural,Government,False
+S00793,St. Mary's Kitswamba Secondary School,Tororo,Eastern,Secondary,Rural,Government-aided,False
+S00794,St. Joseph's Nyendo Secondary School,Lira,Northern,Secondary,Rural,Government,False
+S00795,Hope Bukoto Secondary School,Tororo,Eastern,Secondary,Rural,Government,False
+P00796,Light Buwama Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00797,Bishop Kireka Primary School,Kagadi,Western,Primary,Urban,Government,True
+S00798,Uganda Martyrs Pece Secondary School,Arua,Northern,Secondary,Rural,Government,True
+P00799,Bishop Rubaya Primary School,Gulu,Northern,Primary,Rural,Government-aided,False
+P00800,St. Kizito Nadunget Primary School,Mbale,Eastern,Primary,Urban,Government,False
+P00801,Bishop Busembatia Primary School,Hoima,Western,Primary,Rural,Government-aided,False
+P00802,St. Mary's Nyamitanga Primary School,Kampala,Central,Primary,Urban,Government,False
+P00803,St. Mary's Kisinga Primary School,Masaka,Central,Primary,Urban,Government-aided,False
+P00804,Mixed Oli Primary School,Hoima,Western,Primary,Rural,Government-aided,False
+P00805,Church of Uganda Kyangwali Primary School,Wakiso,Central,Primary,Urban,Government,False
+P00806,Hope Kitswamba Primary School,Mukono,Central,Primary,Urban,Government-aided,False
+S00807,Community Nakivale Secondary School,Gulu,Northern,Secondary,Urban,Government,False
+P00808,Muslim Nagongera Primary School,Kasese,Western,Primary,Rural,Government,False
+P00809,Light Ntenjeru Primary School,Mbarara,Western,Primary,Rural,Government,False
+P00810,St. Kizito Wobulenzi Primary School,Mukono,Central,Primary,Rural,Government,False
+P00811,Light Nakapelimoru Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00812,Hope Pakele Primary School,Kotido,Northern,Primary,Rural,Government,False
+P00813,Muslim Buwama Primary School,Masaka,Central,Primary,Rural,Government,False
+P00814,Muslim Nyendo Primary School,Luwero,Central,Primary,Rural,Government,False
+P00815,Seventh-day Adventist Bombo Primary School,Gulu,Northern,Primary,Rural,Government,False
+S00816,Integrated Kisinga Secondary School,Luwero,Central,Secondary,Rural,Government,False
+P00817,Model Kalagala Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00818,Seventh-day Adventist Busembatia Primary School,Kampala,Central,Primary,Urban,Government,False
+P00819,Community Pakele Primary School,Gulu,Northern,Primary,Urban,Government,False
+P00820,Bishop Adekokwok Primary School,Luwero,Central,Primary,Rural,Government,False
+P00821,Hope Nagongera Primary School,Mukono,Central,Primary,Urban,Government-aided,False
+P00822,Integrated Muhorro Primary School,Kabale,Western,Primary,Rural,Government,False
+P00823,St. Peter's Kiboga Primary School,Iganga,Eastern,Primary,Urban,Government-aided,False
+P00824,St. Charles Lwanga Pajulu Primary School,Mukono,Central,Primary,Urban,Government,False
+S00825,Light Nakivale Secondary School,Kampala,Central,Secondary,Rural,Government,False
+P00826,Kings Kisaasi Primary School,Iganga,Eastern,Primary,Rural,Government-aided,False
+P00827,Church of Uganda Kalagala Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00828,St. Mary's Nakivale Primary School,Kagadi,Western,Primary,Rural,Government,True
+P00829,Mixed Rwanyamahembe Primary School,Lira,Northern,Primary,Rural,Government,False
+S00830,Kings Bugambe Secondary School,Jinja,Eastern,Secondary,Urban,Government,False
+P00831,Mixed Rugashari Primary School,Jinja,Eastern,Primary,Rural,Government-aided,False
+P00832,Uganda Martyrs Rugashari Primary School,Mukono,Central,Primary,Urban,Government,False
+P00833,St. Mary's Busunju Primary School,Kampala,Central,Primary,Urban,Government,False
+P00834,Mixed Kiboga Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00835,Seventh-day Adventist Kitswamba Primary School,Mukono,Central,Primary,Rural,Government,False
+P00836,Light Rugashari Primary School,Wakiso,Central,Primary,Rural,Government,False
+P00837,Hope Nadunget Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00838,Muslim Ofua Primary School,Iganga,Eastern,Primary,Rural,Government,False
+S00839,St. Joseph's Gweri Secondary School,Moroto,Northern,Secondary,Rural,Government,False
+S00840,St. Peter's Gweri Secondary School,Kampala,Central,Secondary,Urban,Government,False
+P00841,Bishop Bukoto Primary School,Kagadi,Western,Primary,Rural,Government,True
+P00842,Mother Kevin Kyanamira Primary School,Jinja,Eastern,Primary,Rural,Government-aided,False
+P00843,Church of Uganda Nakivale Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00844,St. Joseph's Kitwe Primary School,Kampala,Central,Primary,Urban,Government,False
+S00845,Kings Muhorro Secondary School,Mbale,Eastern,Secondary,Urban,Government,False
+P00846,Seventh-day Adventist Kigorobya Primary School,Lira,Northern,Primary,Rural,Government-aided,False
+P00847,St. Joseph's Ofua Primary School,Kagadi,Western,Primary,Rural,Government-aided,True
+S00848,Hope Bwera Secondary School,Adjumani,Northern,Secondary,Rural,Government,True
+S00849,Uganda Martyrs Bombo Secondary School,Masaka,Central,Secondary,Rural,Government,False
+P00850,Light Bugembe Primary School,Tororo,Eastern,Primary,Rural,Government,False
+S00851,St. Joseph's Rugaaga Secondary School,Kagadi,Western,Secondary,Rural,Government,True
+P00852,Model Rwanyamahembe Primary School,Iganga,Eastern,Primary,Urban,Government-aided,False
+P00853,Mixed Mulanda Primary School,Mukono,Central,Primary,Rural,Government,False
+P00854,Community Nakivale Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00855,St. Peter's Bukoto Primary School,Iganga,Eastern,Primary,Rural,Government,False
+P00856,Uganda Martyrs Mabaale Primary School,Kampala,Central,Primary,Rural,Government-aided,False
+P00857,St. Kizito Kiboga Primary School,Mukono,Central,Primary,Rural,Government,False
+P00858,Integrated Buwama Primary School,Arua,Northern,Primary,Rural,Government,True
+P00859,Community Namutumba Primary School,Wakiso,Central,Primary,Urban,Government,False
+P00860,Community Wobulenzi Primary School,Iganga,Eastern,Primary,Rural,Government,False
+P00861,Community Kayunga Primary School,Mukono,Central,Primary,Rural,Government,False
+P00862,St. Mary's Nakaloke Primary School,Mbarara,Western,Primary,Rural,Government,False
+P00863,St. Kizito Bwera Primary School,Kabale,Western,Primary,Rural,Government-aided,False
+P00864,Bishop Dzaipi Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00865,St. Kizito Kalagala Primary School,Kagadi,Western,Primary,Rural,Government,True
+P00866,Mixed Arapai Primary School,Isingiro,Western,Primary,Rural,Government,True
+P00867,Model Kireka Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00868,Model Layibi Primary School,Isingiro,Western,Primary,Rural,Government,True
+P00869,Mixed Buwama Primary School,Hoima,Western,Primary,Urban,Government,False
+P00870,Church of Uganda Nyendo Primary School,Moroto,Northern,Primary,Rural,Government,False
+P00871,Bishop Kisaasi Primary School,Mbarara,Western,Primary,Urban,Government,False
+S00872,Light Kyotera Secondary School,Adjumani,Northern,Secondary,Rural,Government,True
+P00873,St. Kizito Kireka Primary School,Mbale,Eastern,Primary,Rural,Government-aided,False
+P00874,Muslim Rubaya Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00875,Hope Bukoto Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00876,Model Nakivale Primary School,Soroti,Eastern,Primary,Rural,Government,False
+S00877,St. Kizito Kasawo Secondary School,Kagadi,Western,Secondary,Rural,Government-aided,True
+P00878,St. Peter's Kabingo Primary School,Iganga,Eastern,Primary,Urban,Government,False
+P00879,Hope Kyotera Primary School,Kampala,Central,Primary,Rural,Government,False
+S00880,St. Peter's Nyendo Secondary School,Kabale,Western,Secondary,Rural,Government,False
+S00881,St. Joseph's Layibi Secondary School,Soroti,Eastern,Secondary,Rural,Government,False
+P00882,Uganda Martyrs Kabingo Primary School,Soroti,Eastern,Primary,Rural,Government,False
+P00883,Uganda Martyrs Budondo Primary School,Hoima,Western,Primary,Urban,Government,False
+P00884,Hope Layibi Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00885,St. Joseph's Bumbobi Primary School,Luwero,Central,Primary,Rural,Government,False
+P00886,Mixed Kireka Primary School,Mbarara,Western,Primary,Rural,Government,False
+P00887,St. Kizito Bardege Primary School,Mukono,Central,Primary,Rural,Government,False
+P00888,Church of Uganda Busunju Primary School,Soroti,Eastern,Primary,Rural,Government,False
+S00889,Mother Kevin Bwera Secondary School,Mukono,Central,Secondary,Urban,Government-aided,False
+P00890,Community Nyamitanga Primary School,Mukono,Central,Primary,Rural,Government,False
+P00891,Kings Namutumba Primary School,Jinja,Eastern,Primary,Rural,Government,False
+P00892,Uganda Martyrs Pece Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00893,Bishop Rengen Primary School,Soroti,Eastern,Primary,Rural,Government,False
+P00894,Kings Ober Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00895,St. Peter's Mabaale Primary School,Mukono,Central,Primary,Rural,Government,False
+P00896,Kings Bugembe Primary School,Moroto,Northern,Primary,Rural,Government,False
+P00897,Hope Ofua Primary School,Soroti,Eastern,Primary,Rural,Government-aided,False
+P00898,Light Bombo Primary School,Isingiro,Western,Primary,Rural,Government-aided,True
+P00899,St. Mary's Ober Primary School,Kotido,Northern,Primary,Rural,Government-aided,False
+S00900,St. Peter's Rugaaga Secondary School,Iganga,Eastern,Secondary,Rural,Government-aided,False
+P00901,Church of Uganda Kiboga Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00902,Seventh-day Adventist Wobulenzi Primary School,Mbale,Eastern,Primary,Rural,Government,False
+P00903,St. Kizito Rugashari Primary School,Kotido,Northern,Primary,Rural,Government,False
+S00904,Muslim Kyangwali Secondary School,Arua,Northern,Secondary,Rural,Government,True
+P00905,Kings Kisinga Primary School,Isingiro,Western,Primary,Rural,Government,True
+P00906,Muslim Budondo Primary School,Kagadi,Western,Primary,Rural,Government,True
+P00907,St. Joseph's Pajulu Primary School,Kotido,Northern,Primary,Rural,Government,False
+P00908,Church of Uganda Kisaasi Primary School,Jinja,Eastern,Primary,Urban,Government,False
+P00909,Model Bugembe Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00910,Uganda Martyrs Buwama Primary School,Luwero,Central,Primary,Rural,Government,False
+S00911,St. Charles Lwanga Gweri Secondary School,Kampala,Central,Secondary,Urban,Government,False
+P00912,Mother Kevin Bugembe Primary School,Masaka,Central,Primary,Rural,Government,False
+P00913,Seventh-day Adventist Pece Primary School,Mbarara,Western,Primary,Urban,Government,False
+P00914,St. Joseph's Nyendo Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00915,St. Charles Lwanga Kakoba Primary School,Luwero,Central,Primary,Rural,Government,False
+S00916,St. Charles Lwanga Nyamitanga Secondary School,Hoima,Western,Secondary,Rural,Government,False
+P00917,St. Joseph's Bukoto Primary School,Adjumani,Northern,Primary,Rural,Government-aided,True
+P00918,Mother Kevin Lwemiyaga Primary School,Kampala,Central,Primary,Urban,Government,False
+S00919,Uganda Martyrs Wobulenzi Secondary School,Kasese,Western,Secondary,Rural,Government,False
+P00920,Seventh-day Adventist Ntenjeru Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00921,St. Joseph's Nadunget Primary School,Tororo,Eastern,Primary,Urban,Government,False
+P00922,Kings Pakele Primary School,Arua,Northern,Primary,Urban,Government,True
+P00923,Mother Kevin Bumbobi Primary School,Mbale,Eastern,Primary,Rural,Government,False
+P00924,Seventh-day Adventist Bugembe Primary School,Soroti,Eastern,Primary,Rural,Government,False
+P00925,Mixed Bombo Primary School,Mukono,Central,Primary,Rural,Government,False
+P00926,Muslim Bugambe Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00927,St. Mary's Kabingo Primary School,Hoima,Western,Primary,Rural,Government,False
+S00928,Integrated Bumbobi Secondary School,Kabale,Western,Secondary,Rural,Government,False
+S00929,Mixed Kalagala Secondary School,Adjumani,Northern,Secondary,Rural,Government,True
+S00930,St. Kizito Kakoba Secondary School,Gulu,Northern,Secondary,Urban,Government,False
+P00931,Hope Namugongo Primary School,Hoima,Western,Primary,Rural,Government,False
+P00932,Bishop Katikekile Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00933,Muslim Ntenjeru Primary School,Kampala,Central,Primary,Urban,Government,False
+P00934,Mixed Bugembe Primary School,Luwero,Central,Primary,Rural,Government-aided,False
+P00935,Model Mpigi Primary School,Adjumani,Northern,Primary,Rural,Government,True
+S00936,Church of Uganda Lwemiyaga Secondary School,Kabale,Western,Secondary,Rural,Government,False
+P00937,Mother Kevin Bukoto Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00938,Hope Busaana Primary School,Arua,Northern,Primary,Rural,Government-aided,True
+P00939,Seventh-day Adventist Rubaya Primary School,Mukono,Central,Primary,Rural,Government,False
+P00940,Hope Dzaipi Primary School,Kabale,Western,Primary,Urban,Government,False
+P00941,Mother Kevin Namugongo Primary School,Mbale,Eastern,Primary,Rural,Government-aided,False
+P00942,St. Joseph's Ntenjeru Primary School,Kampala,Central,Primary,Urban,Government,False
+S00943,Hope Busembatia Secondary School,Mbale,Eastern,Secondary,Rural,Government,False
+P00944,Seventh-day Adventist Nakawa Primary School,Luwero,Central,Primary,Urban,Government,False
+P00945,Model Buwama Primary School,Hoima,Western,Primary,Urban,Government,False
+P00946,St. Joseph's Kakiri Primary School,Soroti,Eastern,Primary,Urban,Government,False
+P00947,Light Busunju Primary School,Arua,Northern,Primary,Urban,Government,True
+P00948,St. Mary's Buwama Primary School,Luwero,Central,Primary,Rural,Government,False
+P00949,Model Bombo Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00950,Light Busembatia Primary School,Soroti,Eastern,Primary,Urban,Government,False
+P00951,Community Muhorro Primary School,Adjumani,Northern,Primary,Rural,Government,True
+P00952,Church of Uganda Kitwe Primary School,Wakiso,Central,Primary,Rural,Government,False
+P00953,Kings Nakapelimoru Primary School,Tororo,Eastern,Primary,Rural,Government,False
+P00954,Light Kitwe Primary School,Kasese,Western,Primary,Urban,Government-aided,False
+S00955,Church of Uganda Muhorro Secondary School,Lira,Northern,Secondary,Rural,Government-aided,False
+S00956,Model Bombo Secondary School,Mbale,Eastern,Secondary,Rural,Government,False
+P00957,Uganda Martyrs Adekokwok Primary School,Hoima,Western,Primary,Rural,Government,False
+S00958,Mixed Bumbobi Secondary School,Mukono,Central,Secondary,Rural,Government,False
+P00959,Light Kitswamba Primary School,Iganga,Eastern,Primary,Rural,Government,False
+P00960,Mixed Nansana Primary School,Kagadi,Western,Primary,Rural,Government,True
+P00961,Mother Kevin Rwanyamahembe Primary School,Adjumani,Northern,Primary,Rural,Government-aided,True
+P00962,Mother Kevin Bardege Primary School,Iganga,Eastern,Primary,Rural,Government,False
+P00963,St. Peter's Ober Primary School,Mbale,Eastern,Primary,Rural,Government,False
+P00964,Mother Kevin Wobulenzi Primary School,Hoima,Western,Primary,Rural,Government,False
+S00965,Church of Uganda Kitswamba Secondary School,Arua,Northern,Secondary,Rural,Government,True
+P00966,Kings Bugambe Primary School,Jinja,Eastern,Primary,Urban,Government,False
+S00967,Mixed Arapai Secondary School,Moroto,Northern,Secondary,Rural,Government,False
+P00968,Community Bwera Primary School,Kasese,Western,Primary,Rural,Government,False
+P00969,Integrated Lwemiyaga Primary School,Moroto,Northern,Primary,Rural,Government-aided,False
+P00970,St. Charles Lwanga Kiboga Primary School,Arua,Northern,Primary,Rural,Government-aided,True
+S00971,St. Mary's Nagongera Secondary School,Soroti,Eastern,Secondary,Rural,Government,False
+P00972,Kings Busembatia Primary School,Kagadi,Western,Primary,Rural,Government,True
+S00973,Integrated Kyanamira Secondary School,Masaka,Central,Secondary,Urban,Government,False
+P00974,St. Kizito Koro Primary School,Luwero,Central,Primary,Rural,Government-aided,False
+P00975,Seventh-day Adventist Layibi Primary School,Arua,Northern,Primary,Rural,Government,True
+P00976,Seventh-day Adventist Adekokwok Primary School,Iganga,Eastern,Primary,Urban,Government,False
+P00977,St. Peter's Kalagala Primary School,Gulu,Northern,Primary,Rural,Government,False
+P00978,Church of Uganda Kyotera Primary School,Kabale,Western,Primary,Rural,Government,False
+P00979,St. Charles Lwanga Wobulenzi Primary School,Lira,Northern,Primary,Rural,Government,False
+P00980,Light Mpigi Primary School,Mbale,Eastern,Primary,Rural,Government,False
+S00981,St. Peter's Kakoba Secondary School,Hoima,Western,Secondary,Rural,Government,False
+P00982,Mother Kevin Bwera Primary School,Soroti,Eastern,Primary,Rural,Government,False
+P00983,St. Joseph's Busunju Primary School,Kabale,Western,Primary,Rural,Government-aided,False
+P00984,Model Dzaipi Primary School,Kabale,Western,Primary,Rural,Government,False
+P00985,Hope Mpigi Primary School,Kampala,Central,Primary,Urban,Government,False
+P00986,Seventh-day Adventist Kakiri Primary School,Luwero,Central,Primary,Urban,Government,False
+P00987,St. Peter's Kigorobya Primary School,Mbarara,Western,Primary,Rural,Government,False
+P00988,Seventh-day Adventist Kireka Primary School,Gulu,Northern,Primary,Rural,Government-aided,False
+P00989,Light Nyendo Primary School,Masaka,Central,Primary,Urban,Government,False
+S00990,St. Kizito Arapai Secondary School,Arua,Northern,Secondary,Urban,Government,True
+S00991,Integrated Wobulenzi Secondary School,Kasese,Western,Secondary,Rural,Government,False
+P00992,Mother Kevin Busembatia Primary School,Mbarara,Western,Primary,Rural,Government-aided,False
+P00993,St. Charles Lwanga Nyamitanga Primary School,Iganga,Eastern,Primary,Rural,Government-aided,False
+P00994,St. Charles Lwanga Nansana Primary School,Mbale,Eastern,Primary,Rural,Government,False
+P00995,Uganda Martyrs Bardege Primary School,Lira,Northern,Primary,Urban,Government,False
+S00996,St. Peter's Kyotera Secondary School,Jinja,Eastern,Secondary,Urban,Government-aided,False
+P00997,St. Kizito Mabaale Primary School,Kabale,Western,Primary,Rural,Government,False
+P00998,Seventh-day Adventist Nadunget Primary School,Iganga,Eastern,Primary,Rural,Government,False
+P00999,St. Mary's Ntenjeru Primary School,Arua,Northern,Primary,Rural,Government,True
+P01000,Hope Kireka Primary School,Moroto,Northern,Primary,Rural,Government,False
